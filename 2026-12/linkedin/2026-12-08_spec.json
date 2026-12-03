@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-08_linkedin_remplacement-extra",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants et bars · Niveau intermédiaire",
+   "title": "Un serveur absent ce soir ?<br><span class=\"hl\">Vos extras sont prévenus</span>",
+   "chips": [
+    "Vous signalez l'absence depuis votre téléphone",
+    "Vos extras reçoivent un SMS avec un lien",
+    "Vous confirmez le premier disponible"
+   ],
+   "action": "Une automatisation, votre décision"
+  }
+ ]
+}

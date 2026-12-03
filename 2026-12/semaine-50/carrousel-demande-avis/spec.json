@@ -1,0 +1,85 @@
+{
+ "name": "2026-12-07_carrousel_demande-avis",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, cafés, petits hôtels",
+   "title": "Tes clients sont contents… <span class=\"hl\">mais ils ne laissent pas d'avis.</span>",
+   "lead": "Une demande d'avis part toute seule le lendemain, au bon moment. Automatisation de niveau intermédiaire."
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Un client ravi rentre chez lui… et oublie",
+   "body": "Sur le moment, il te dit que c'était parfait. Le lendemain, il est passé à autre chose. Demander un avis à chaque table, en plein service, personne n'y pense."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "La visite est terminée",
+   "problem": "tu ne sais plus qui est venu la veille.",
+   "actions": [
+    "Chaque soir, la liste des réservations honorées arrive dans Make",
+    "Par la connexion de ton logiciel de réservation, s'il le permet",
+    "Sinon : un export de la journée déposé dans Google Sheets"
+   ],
+   "tools": [
+    "Logiciel de réservation",
+    "Make",
+    "Google Sheets"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "Make vérifie avant d'envoyer",
+   "problem": "un message de trop, et le client se désabonne.",
+   "actions": [
+    "Seulement les clients qui ont accepté de recevoir tes messages",
+    "Pas de nouvelle demande s'il en a déjà reçu une cette année",
+    "On demande à tout le monde, sans trier les clients contents (Google l'interdit)"
+   ],
+   "tools": [
+    "Make",
+    "Google Sheets"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Le lendemain, un message court",
+   "problem": "un lien vers ta page d'accueil, personne ne clique.",
+   "actions": [
+    "E-mail ou SMS (service payant) le lendemain en fin de matinée",
+    "Le lien ouvre directement la fenêtre d'avis de ta fiche Google",
+    "Le message est signé de ton prénom, écrit avec tes mots"
+   ],
+   "tools": [
+    "Make",
+    "Gmail ou Brevo",
+    "Fiche Google"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "text",
+   "dark": true,
+   "kicker": "Ce qui reste humain",
+   "title": "L'automatisation demande, <span class=\"hl\">c'est toi qui réponds</span>",
+   "body": "Chaque avis, positif ou négatif, mérite ta réponse. Un client mécontent, un litige, un remboursement : tu le traites toi-même, jamais l'automatisation."
+  },
+  {
+   "type": "cta",
+   "kicker": "À garder",
+   "title": "La méthode pour récolter des avis sans y penser",
+   "lead": "Garde-la pour la mettre en place en janvier, au calme.",
+   "action": "Enregistre ce post"
+  }
+ ]
+}

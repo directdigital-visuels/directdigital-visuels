@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-10_linkedin_chiffres-semaine",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants et cafés · Niveau avancé",
+   "title": "Vos chiffres de la semaine,<br><span class=\"hl\">chaque lundi matin</span>",
+   "chips": [
+    "Le rapport de caisse rangé chaque soir",
+    "Les calculs faits dans Google Sheets",
+    "Un résumé rédigé par l'IA le lundi"
+   ],
+   "action": "Des chiffres, pas des impressions"
+  }
+ ]
+}

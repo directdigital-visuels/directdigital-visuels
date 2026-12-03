@@ -1,0 +1,50 @@
+{
+ "name": "2026-12-09_carrousel_pas-le-temps",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Objection fréquente",
+   "title": "« Je n'ai pas le temps de m'occuper de ça. » <span class=\"hl\">Justement.</span>",
+   "lead": "Ce qu'une automatisation te demande vraiment, et ce qu'elle ne te demande pas."
+  },
+  {
+   "type": "text",
+   "kicker": "En décembre",
+   "title": "Ne change rien pendant le rush",
+   "body": "En plein coup de feu, ce n'est pas le moment d'installer un nouvel outil. Note seulement la tâche de bureau qui t'agace le plus. On s'en occupe en janvier, quand ça respire."
+  },
+  {
+   "type": "text",
+   "kicker": "Ce que tu fais",
+   "title": "Tu décris, tu relis, tu valides",
+   "body": "Tu me racontes la tâche pendant 20 minutes, au téléphone ou autour d'un café. Tu me donnes accès aux outils que tu utilises déjà. Tu relis les premiers messages avant qu'ils partent."
+  },
+  {
+   "type": "text",
+   "kicker": "Ce que tu ne fais pas",
+   "title": "Tu ne paramètres rien",
+   "body": "Tu n'apprends ni Make, ni n8n, ni aucun autre outil. Tu ne changes pas de logiciel de réservation ni de caisse. Le montage, les essais et les réglages, c'est mon travail."
+  },
+  {
+   "type": "text",
+   "kicker": "Pour commencer",
+   "title": "Une seule tâche, pas un grand chantier",
+   "body": "Celle qui revient tous les jours, et rien d'autre. Si elle ne te soulage pas, on l'arrête. Et parfois, ma réponse est non : certaines tâches ne valent pas la peine d'être automatisées."
+  },
+  {
+   "type": "text",
+   "dark": true,
+   "kicker": "Ce qui reste humain",
+   "title": "Tu gardes la main <span class=\"hl\">sur ce qui compte</span>",
+   "body": "Allergènes, litiges, remboursements, réponses délicates : c'est toujours toi. L'automatisation s'occupe du répétitif, pas de la relation avec tes clients."
+  },
+  {
+   "type": "cta",
+   "kicker": "À partager",
+   "title": "Tu connais un gérant qui n'a jamais le temps ?",
+   "lead": "Envoie-lui ce post, il le lira à la pause.",
+   "action": "Envoie ce post"
+  }
+ ]
+}

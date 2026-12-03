@@ -1,0 +1,83 @@
+{
+ "name": "2026-12-11_carrousel_commande-couverts",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants · Démonstration",
+   "title": "Les couverts du week-end <span class=\"hl\">préparent ta commande.</span>",
+   "lead": "Démonstration d'une automatisation avancée que je mets en place. Exemple fictif."
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Trop commander, c'est jeter. Pas assez, c'est rayer un plat.",
+   "body": "Le jeudi soir, tu estimes les quantités de tête, entre les réservations, le stock et tes fiches techniques. En décembre, avec les groupes, une erreur se voit vite."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Jeudi 15 h, le point est fait",
+   "problem": "les réservations bougent jusqu'au dernier moment.",
+   "actions": [
+    "Make récupère les couverts réservés du week-end (si ton logiciel le permet, sinon un export)",
+    "Tu ajoutes ta part habituelle de clients sans réservation",
+    "Le stock restant vient de ton tableau Google Sheets"
+   ],
+   "tools": [
+    "Logiciel de réservation",
+    "Make",
+    "Google Sheets"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "Tes fiches techniques font le calcul",
+   "problem": "le calcul à la main prend du temps et se trompe.",
+   "actions": [
+    "Couverts prévus × grammages de tes fiches techniques",
+    "Moins ce qu'il reste en stock",
+    "Arrondi au conditionnement de chaque fournisseur"
+   ],
+   "tools": [
+    "Google Sheets"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Un brouillon de commande par fournisseur",
+   "problem": "recopier chaque commande, fournisseur par fournisseur.",
+   "actions": [
+    "Une liste par fournisseur, prête à vérifier",
+    "Un brouillon d'e-mail t'attend dans Gmail ou Outlook",
+    "Rien ne part sans ton clic"
+   ],
+   "tools": [
+    "Make ou n8n",
+    "Gmail ou Outlook"
+   ],
+   "level": "Sur mesure"
+  },
+  {
+   "type": "text",
+   "dark": true,
+   "kicker": "Ce qui reste humain",
+   "title": "Le tableau propose, <span class=\"hl\">toi tu commandes</span>",
+   "body": "Météo, match, groupe de dernière minute : tu ajustes les quantités avant d'envoyer. Ton expérience reste la règle, le calcul t'évite seulement de repartir de zéro."
+  },
+  {
+   "type": "cta",
+   "kicker": "Pour ton établissement",
+   "title": "Tu veux une commande prête à vérifier chaque jeudi ?",
+   "lead": "Écris-moi en message privé, c'est moi, Yohan, qui réponds. On regarde si ça vaut le coup chez toi : parfois, la réponse est non.",
+   "action": "Écris-moi en message privé"
+  }
+ ]
+}

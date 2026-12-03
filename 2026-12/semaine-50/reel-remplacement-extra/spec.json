@@ -1,0 +1,98 @@
+{
+ "name": "2026-12-08_reel_remplacement-extra",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants, bars",
+  "title": "Un serveur malade ? <span>Le remplaçant se trouve seul.</span>",
+  "tags": [
+   "Make + Google Sheets",
+   "Niveau intermédiaire"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/chef-au-telephone-cuisine.jpg",
+   "tag": "Samedi, 17 h",
+   "lines": [
+    "Un serveur malade,",
+    "*service complet ce soir*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Restaurants, bars",
+   "lines": [
+    "Trouver un extra",
+    "sans appeler tout le monde"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 5.0,
+   "title": "Ce que reçoit *ton extra*",
+   "name": "Le Bistrot (exemple fictif)",
+   "sub": "SMS",
+   "messages": [
+    {
+     "side": "in",
+     "text": "Ce soir, 18 h à 23 h, dispo ? Réponds ici : [lien]"
+    },
+    {
+     "side": "out",
+     "text": "Dispo ✅"
+    },
+    {
+     "side": "in",
+     "text": "Merci, c'est noté !"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.0,
+   "theme": "light",
+   "kicker": "Niveau intermédiaire · Make",
+   "title": "Le remplacement *s'organise*",
+   "items": [
+    "Tu signales l'absence depuis ton téléphone (Google Forms)",
+    "Make prévient tes extras par SMS (service payant)",
+    "Le premier « dispo » s'inscrit dans Google Sheets",
+    "Tu confirmes, les autres sont prévenus que c'est pourvu"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.6,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Tu appelles un par un",
+     "Entre deux commandes",
+     "Messagerie, messagerie…"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Un seul geste sur ton téléphone",
+     "Tous tes extras prévenus",
+     "Tu confirmes le premier dispo"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Tu gères ton service,",
+    "*pas ton répertoire.*"
+   ],
+   "cta": "Envoie-le à ton second",
+   "cta_icon": "send"
+  }
+ ]
+}

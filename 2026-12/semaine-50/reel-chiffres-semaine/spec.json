@@ -1,0 +1,96 @@
+{
+ "name": "2026-12-10_reel_chiffres-semaine",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants, cafés",
+  "title": "Ta semaine était bonne ? <span>La réponse arrive le lundi.</span>",
+  "tags": [
+   "Make ou n8n + IA",
+   "Niveau avancé"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/avatar-espresso-bar.jpg",
+   "tag": "Lundi matin",
+   "lines": [
+    "Ta semaine était bonne ?",
+    "*Mystère jusqu'au bilan*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Restaurants, cafés",
+   "lines": [
+    "Tes chiffres de la semaine",
+    "dans ton téléphone"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 4.6,
+   "title": "Lundi, *10 h*",
+   "notifs": [
+    {
+     "app": "Gmail",
+     "title": "Ta semaine en 4 lignes",
+     "text": "Chiffre d'affaires, couverts, ticket moyen (exemple fictif)",
+     "time": "10:00"
+    },
+    {
+     "app": "Google Sheets",
+     "title": "Midi en baisse, soir en hausse",
+     "text": "Comparé à la semaine précédente (exemple fictif)",
+     "time": "10:01"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.2,
+   "theme": "light",
+   "kicker": "Niveau avancé · Make ou n8n",
+   "title": "Le tableau *se remplit seul*",
+   "items": [
+    "Ta caisse envoie son rapport du soir par e-mail (si elle le permet)",
+    "Make range les chiffres dans Google Sheets",
+    "Le lundi, l'IA rédige un résumé de la semaine",
+    "Les calculs restent dans Sheets : l'IA résume, elle ne compte pas"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.6,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Les tickets Z dans un tiroir",
+     "Une impression, pas un chiffre",
+     "Le bilan arrive trop tard"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Un tableau à jour chaque soir",
+     "Un résumé chaque lundi",
+     "Tu ajustes la semaine suivante"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Tu décides avec tes chiffres,",
+    "*pas seulement à l'instinct.*"
+   ],
+   "cta": "Envoie-le à ton associé",
+   "cta_icon": "send"
+  }
+ ]
+}

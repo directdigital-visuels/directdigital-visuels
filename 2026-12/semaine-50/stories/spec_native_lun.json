@@ -1,0 +1,9 @@
+{
+ "name": "2026-12-07_story_avis-google",
+ "bg": "../../../kit/brand/story-bg/bg_bar.jpg",
+ "tag": "Question du soir 👀",
+ "lines": ["Un client a adoré son repas.", "Tu lui demandes", "un avis Google ?"],
+ "hl": "avis Google",
+ "foot": "Vote au-dessus ou réponds-moi en message 👆",
+ "sticker_space": true
+}
