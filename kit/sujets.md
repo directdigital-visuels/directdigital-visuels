@@ -23,6 +23,13 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [x] Réveillon : acompte, confirmation et rappel automatiques (Reel, 01/12)
 - [x] Hôtel : demandes spéciales (lit bébé, arrivée tardive) repérées par l'IA et transmises à l'équipe (Reel, 03/12)
 - [x] Factures fournisseurs : contrôle automatique des écarts livré / facturé (carrousel décision, 04/12)
+- [x] Avis Google : demande automatique le lendemain de la visite, sans trier les clients contents (carrousel, 07/12)
+- [x] Serveur absent : SMS aux extras, le premier dispo s'inscrit, le gérant confirme (Reel, 08/12)
+- [x] Chiffres de la semaine : rapport de caisse → Google Sheets → résumé IA le lundi (Reel, 10/12)
+- [x] Commande fournisseur calculée sur les couverts réservés et les fiches techniques (carrousel décision, 11/12)
+- [ ] Recrutement saisonnier : candidatures par e-mail → l'IA extrait disponibilités et expérience → tableau, le gérant décide
+- [ ] Click and collect du matin (café) : précommande en ligne → liste de préparation par créneau
+- [ ] Hôtel : message après le départ (remerciement + demande d'avis), règles de consentement
 
 ## Comprendre l'IA (version CHR)
 - [x] IA, automatisation, agent IA : version restaurant (Reel, 21/10)
@@ -46,7 +53,7 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [ ] Pourquoi les cafés, hôtels et restaurants
 
 ## Preuve (un contenu par semaine, le mercredi — voir kit/strategie/STRATEGIE.md)
-- [ ] Objection : « Je n'ai pas le temps de m'occuper de ça »
+- [x] Objection : « Je n'ai pas le temps de m'occuper de ça » (carrousel preuve, 09/12)
 - [x] Objection : « C'est trop technique pour moi » (carrousel preuve, 25/11)
 - [x] Objection : « Mes clients vont sentir que c'est un robot » (carrousel preuve, 02/12)
 - [ ] Coulisses : une automatisation montée par Yohan, étape par étape (capture réelle à fournir)

@@ -8,12 +8,15 @@ Objectif en cours (hypothèse à valider) : 3 diagnostics réalisés avant le 31
 |---|---|---|---|---|---|---|---|---|
 | Point de départ (13/11) | non suivi | 1 (depuis le 21/10) | inconnu | 0 | 0 | 7 (réels du 27/10 au 12/11) | 6 | 292 |
 | S47 (16-22/11, Metricool complété le 26/11) | à fournir par Yohan | à fournir | à fournir | à fournir | 0 | 32,5 (17/11 : 8 ; 19/11 : 57, réel hybride avec visage) | 5,3 (16/11 : 6, 18/11 : 4, 20/11 : 6) | 293 (20/11) |
-| S48 (23-29/11, Metricool partiel au 26/11) | à fournir par Yohan | à fournir | à fournir | à fournir | 0 | 14 (1 réel mesuré, 24/11 ; 26/11 et 27/11 pas encore mesurés) | 4,5 (23/11 : 4, 25/11 : 5 ; visuel outils 25/11 : 4) | 290 (25/11) |
-| S49 (30/11-06/12) | | | | | | | | |
+| S48 (23-29/11, Metricool complété le 03/12) | à fournir par Yohan | à fournir | à fournir | à fournir | 0 | 15,3 (24/11 : 15, 26/11 : 21, 27/11 : 10) | 6,7 (23/11 : 5, 25/11 : 8, 27/11 : 7 ; visuel outils 25/11 : 5) | 291 (29/11) |
+| S49 (30/11-06/12, Metricool partiel au 03/12) | à fournir par Yohan | à fournir | à fournir | à fournir | 0 | 38 (1 réel mesuré, 01/12, réel hybride avec visage ; 03/12 pas encore mesuré) | 4 (30/11 : 4, 02/12 : 4 ; 04/12 pas encore publié) | 292 (02/12) |
+| S50 (07-13/12) | | | | | | | | |
 
 Note S47 (Metricool, 05/11 → 18/11) : 0 partage, 0 enregistrement et 0 interaction sur les carrousels et réels Instagram depuis le 09/11 ; portée des carrousels en baisse (6 → 4-5) ; abonnés IG stables (289 → 291). Facebook : 8 abonnés, portée des posts du fil 0 à 2, réel tri des messages (17/11) 165 vues.
 
 Note S48 (Metricool, 12/11 → 26/11) : toujours 0 partage et 0 enregistrement sur Instagram (seules interactions : 2 sur le carrousel « briefing du matin » du 20/11). Le réel hybride avec visage du 19/11 a touché 57 personnes, les autres réels 8 à 14. Taux de défilement dans les 3 premières secondes : 71 à 92 %. Abonnés IG 290-293 (+8 / -8 sur 14 jours). Facebook : 9 abonnés, posts du fil 0 à 2 vues, réels 148 à 168 vues (17/11 et 24/11), 34 (19/11). Expérience envoi / enregistrement : 0 des deux côtés depuis 3 semaines, impossible à départager à ce niveau de portée.
+
+Note S49 (Metricool, 19/11 → 03/12) : toujours 0 partage et 0 enregistrement sur Instagram (carrousels et réels). Interactions : 1 sur le réel réveillon du 01/12, 1 sur le carrousel du 27/11. Les réels avec visage restent devant (19/11 : 58, 01/12 : 38) ; taux de défilement des réels 72 à 88 %. Abonnés IG 290-293 (+7 / -5 sur 14 jours). Facebook : 11 abonnés (+2), posts du fil 0 vue sauf 20/11 (2), réels 90 à 148 vues. Expérience envoi / enregistrement : 4 semaines à 0 des deux côtés ; S50 continue l'alternance (lundi « enregistre », mercredi « envoie ») en attendant la décision de Yohan.
 
 Sources : messages, conversations et diagnostics = CRM (récapitulatif prospection du vendredi) ; GUIDE = ManyChat (chiffre donné par Yohan) ; portées et abonnés = Metricool.
 

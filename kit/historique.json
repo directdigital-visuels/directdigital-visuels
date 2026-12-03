@@ -904,5 +904,145 @@
   "fichiers": [
    "2026-11/semaine-49/stories/2026-12-04_story_factures.png"
   ]
+ },
+ {
+  "date": "2026-12-07T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel",
+  "sujet": "Demande d'avis Google automatique le lendemain : réservations honorées → Make (logiciel s'il le permet, sinon export Google Sheets) → règles (consentement, 1 par an, sans trier les clients contents) → e-mail/SMS avec lien direct vers la fiche Google ; réponses aux avis humaines (niveau intermédiaire, CTA « Enregistre ce post »)",
+  "uuids": [
+   "8447105277178300910",
+   "2936204338422170067"
+  ],
+  "fichiers": "2026-12/semaine-50/carrousel-demande-avis/"
+ },
+ {
+  "date": "2026-12-07T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story à sondage (notification, autoPublish false)",
+  "sujet": "Story sondage : un client a adoré son repas, tu lui demandes un avis Google ?",
+  "uuids": [
+   "-1886131061743073100"
+  ],
+  "fichiers": [
+   "2026-12/semaine-50/stories/2026-12-07_story_avis-google.png"
+  ]
+ },
+ {
+  "date": "2026-12-08T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : serveur absent, vos extras prévenus",
+  "uuids": [
+   "-1252868964830723400"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-08_linkedin_remplacement-extra_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-08T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Serveur absent : Google Forms → Make → SMS aux extras (service payant) avec lien « dispo » → premier inscrit dans Google Sheets → le gérant confirme, les autres sont prévenus (réel hybride v2, niveau intermédiaire, accroche photo chef au téléphone)",
+  "uuids": [
+   "-4171214649734508942",
+   "-4376954181709443751"
+  ],
+  "fichiers": "2026-12/semaine-50/reel-remplacement-extra/"
+ },
+ {
+  "date": "2026-12-09T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (preuve)",
+  "sujet": "Objection « je n'ai pas le temps » : ne rien changer pendant le rush, ce que tu fais (décrire, donner accès, relire), ce que tu ne fais pas (paramétrer), une seule tâche (CTA « Envoie ce post »)",
+  "uuids": [
+   "4957442524854176823",
+   "-4608479377890721189"
+  ],
+  "fichiers": "2026-12/semaine-50/carrousel-pas-le-temps/"
+ },
+ {
+  "date": "2026-12-09T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : la tâche de bureau que tu gardes pour janvier, c'est laquelle ?",
+  "uuids": [
+   "-4163145601826730511"
+  ],
+  "fichiers": [
+   "2026-12/semaine-50/stories/2026-12-09_story_tache-janvier.png"
+  ]
+ },
+ {
+  "date": "2026-12-10T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : vos chiffres de la semaine chaque lundi matin",
+  "uuids": [
+   "1244491282351672975"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-10_linkedin_chiffres-semaine_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-10T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Chiffres de la semaine : rapport de caisse du soir par e-mail (si le logiciel le permet) → Make/n8n → Google Sheets (CA, couverts, ticket moyen) → résumé IA le lundi, calculs dans Sheets (réel hybride v2, niveau avancé, accroche photo espresso)",
+  "uuids": [
+   "-1594888414874154806",
+   "2874896347050363952"
+  ],
+  "fichiers": "2026-12/semaine-50/reel-chiffres-semaine/"
+ },
+ {
+  "date": "2026-12-11T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (décision)",
+  "sujet": "Commande fournisseur calculée sur les couverts réservés du week-end : Make récupère les couverts → fiches techniques × couverts − stock, arrondi au conditionnement (Google Sheets) → brouillon par fournisseur, validé par le gérant (démonstration avancée, exemple fictif, CTA « écris-moi en message privé »)",
+  "uuids": [
+   "3605502152680228618",
+   "5184503618386215911"
+  ],
+  "fichiers": "2026-12/semaine-50/carrousel-commande-couverts/"
+ },
+ {
+  "date": "2026-12-11T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : ta commande du week-end, fiches techniques ou à l'œil ?",
+  "uuids": [
+   "-6239842960055514992"
+  ],
+  "fichiers": [
+   "2026-12/semaine-50/stories/2026-12-11_story_commande-weekend.png"
+  ]
  }
 ]
