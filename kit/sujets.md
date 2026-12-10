@@ -27,8 +27,10 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [x] Serveur absent : SMS aux extras, le premier dispo s'inscrit, le gérant confirme (Reel, 08/12)
 - [x] Chiffres de la semaine : rapport de caisse → Google Sheets → résumé IA le lundi (Reel, 10/12)
 - [x] Commande fournisseur calculée sur les couverts réservés et les fiches techniques (carrousel décision, 11/12)
-- [ ] Recrutement saisonnier : candidatures par e-mail → l'IA extrait disponibilités et expérience → tableau, le gérant décide
-- [ ] Click and collect du matin (café) : précommande en ligne → liste de préparation par créneau
+- [x] Recrutement saisonnier : candidatures par e-mail → l'IA extrait disponibilités et expérience → tableau, le gérant décide (carrousel, 14/12)
+- [x] Click and collect du matin (café) : précommande en ligne → liste de préparation par créneau (Reel, 15/12)
+- [x] Relevés de température des frigos : QR code → formulaire → tableau, alerte hors seuil ou oubli (Reel, 17/12)
+- [x] Boîte mail triée par l'IA : étiquettes, factures au comptable, brouillons, réclamations en haut (carrousel décision, 18/12)
 - [ ] Hôtel : message après le départ (remerciement + demande d'avis), règles de consentement
 
 ## Comprendre l'IA (version CHR)
@@ -56,6 +58,7 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [x] Objection : « Je n'ai pas le temps de m'occuper de ça » (carrousel preuve, 09/12)
 - [x] Objection : « C'est trop technique pour moi » (carrousel preuve, 25/11)
 - [x] Objection : « Mes clients vont sentir que c'est un robot » (carrousel preuve, 02/12)
+- [x] Objection : « Et si ça plante en plein service ? » (carrousel preuve, 16/12)
 - [ ] Coulisses : une automatisation montée par Yohan, étape par étape (capture réelle à fournir)
 - [ ] Une question réellement posée par un gérant cette semaine (à fournir par Yohan)
 

@@ -1044,5 +1044,145 @@
   "fichiers": [
    "2026-12/semaine-50/stories/2026-12-11_story_commande-weekend.png"
   ]
+ },
+ {
+  "date": "2026-12-14T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel",
+  "sujet": "Recrutement saisonnier : candidatures dans Gmail/Outlook → Make → l'IA extrait poste, disponibilités, expérience (sans noter ni écarter) → Google Sheets + accusé de réception, le gérant choisit ; information des candidats et suppression après délai (niveau intermédiaire, CTA « Envoie ce post »)",
+  "uuids": [
+   "7396986661579014787",
+   "-3328888378939457356"
+  ],
+  "fichiers": "2026-12/semaine-51/carrousel-candidatures/"
+ },
+ {
+  "date": "2026-12-14T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story à sondage (notification, autoPublish false)",
+  "sujet": "Story sondage : les candidatures pour la saison, tu les reçois où ?",
+  "uuids": [
+   "4539597860762045877"
+  ],
+  "fichiers": [
+   "2026-12/semaine-51/stories/2026-12-14_story_candidatures.png"
+  ]
+ },
+ {
+  "date": "2026-12-15T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : cafés, précommandes du matin prêtes par créneau",
+  "uuids": [
+   "-3999941363975502986"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-15_linkedin_precommande-cafe_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-15T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Café : précommande du matin (formulaire produits + créneau → Make → Google Sheets par créneau → confirmation e-mail → liste de préparation à 6 h 30 sur la tablette, alerte créneau chargé) (réel hybride v2, niveau intermédiaire, accroche photo bar)",
+  "uuids": [
+   "-7276466966519459884",
+   "-3371254746103135395"
+  ],
+  "fichiers": "2026-12/semaine-51/reel-precommande-cafe/"
+ },
+ {
+  "date": "2026-12-16T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (preuve)",
+  "sujet": "Objection « et si ça plante en plein service ? » : alerte Make/n8n, plan B écrit, outils existants inchangés, décisions sensibles humaines (CTA « Enregistre ce post »)",
+  "uuids": [
+   "4953360384246237824",
+   "-3655375425339961597"
+  ],
+  "fichiers": "2026-12/semaine-51/carrousel-panne-service/"
+ },
+ {
+  "date": "2026-12-16T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : si ta caisse ou ton logiciel plante en plein service, ton plan B ?",
+  "uuids": [
+   "6916222411175315630"
+  ],
+  "fichiers": [
+   "2026-12/semaine-51/stories/2026-12-16_story_plan-b.png"
+  ]
+ },
+ {
+  "date": "2026-12-17T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : relevés de température, l'alerte avant le problème",
+  "uuids": [
+   "8763670494791682876"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-17_linkedin_releves-temperature_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-17T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Relevés de température : QR code par frigo → Google Forms → Google Sheets daté → Make alerte hors seuil ou relevé oublié → action corrective notée par un humain (réel hybride v2, niveau intermédiaire, accroche avatar téléphone cuisine)",
+  "uuids": [
+   "7968610448839821170",
+   "-2131305551376923533"
+  ],
+  "fichiers": "2026-12/semaine-51/reel-releves-temperature/"
+ },
+ {
+  "date": "2026-12-18T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (décision)",
+  "sujet": "Boîte mail triée : Make/n8n surveille Gmail/Outlook → l'IA classe (groupe, fournisseur, candidature, réclamation, pub ; doute = « À voir ») → étiquettes, factures au comptable si décidé, brouillon pour les groupes, réclamations en haut sans réponse automatique (démonstration avancée, exemple fictif, CTA « écris-moi en message privé »)",
+  "uuids": [
+   "-3767812886745559407",
+   "-4972392175870849961"
+  ],
+  "fichiers": "2026-12/semaine-51/carrousel-tri-emails/"
+ },
+ {
+  "date": "2026-12-18T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : ta boîte mail pro, tu la tries quand ?",
+  "uuids": [
+   "-3545029500852810587"
+  ],
+  "fichiers": [
+   "2026-12/semaine-51/stories/2026-12-18_story_boite-mail.png"
+  ]
  }
 ]
