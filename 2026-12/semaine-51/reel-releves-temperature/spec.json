@@ -1,0 +1,97 @@
+{
+ "name": "2026-12-17_reel_releves-temperature",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants, cafés, hôtels",
+  "title": "Relevés de température : <span>l'alerte avant le problème.</span>",
+  "tags": [
+   "Google Forms + Make",
+   "Niveau intermédiaire"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/avatar-telephone-cuisine.jpg",
+   "tag": "Lundi, 10 h",
+   "lines": [
+    "Le relevé du frigo,",
+    "*quelqu'un l'a fait ?*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Cuisine",
+   "lines": [
+    "Tes relevés de température",
+    "sans classeur oublié"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 5.0,
+   "title": "Ce qui arrive *sur ton téléphone*",
+   "notifs": [
+    {
+     "app": "Make",
+     "title": "Chambre froide hors seuil",
+     "text": "7 °C relevé, ton seuil : 4 °C (exemple fictif)",
+     "time": "10 h 02"
+    },
+    {
+     "app": "Make",
+     "title": "Relevé manquant",
+     "text": "Frigo du bar pas encore relevé ce matin",
+     "time": "10 h 30"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.4,
+   "theme": "light",
+   "kicker": "Niveau intermédiaire · Make",
+   "title": "Le relevé *se trace tout seul*",
+   "items": [
+    "Un QR code sur chaque frigo ouvre un formulaire",
+    "Température et initiales, rien de plus",
+    "Google Sheets garde tout, daté et classé",
+    "Hors seuil ou oubli : Make prévient le responsable",
+    "L'action corrective, c'est un humain qui la note"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.2,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Un classeur près du frigo",
+     "Des cases vides le lundi",
+     "On voit le problème trop tard"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Un relevé daté à chaque fois",
+     "Un rappel s'il manque",
+     "Une alerte tout de suite"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Ton plan de maîtrise sanitaire,",
+    "*tenu à jour.*"
+   ],
+   "cta": "Envoie-le à ton chef",
+   "cta_icon": "send"
+  }
+ ]
+}

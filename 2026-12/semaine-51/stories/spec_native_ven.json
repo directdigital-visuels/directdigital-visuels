@@ -1,0 +1,12 @@
+{
+ "name": "2026-12-18_story_boite-mail",
+ "bg": "../../../kit/brand/story-bg/bg_bar.jpg",
+ "tag": "Question du soir 👀",
+ "lines": [
+  "Ta boîte mail pro,",
+  "tu la tries quand ?",
+  "Le matin, le soir… jamais ?"
+ ],
+ "hl": "boîte mail",
+ "foot": "Réponds-moi en message 👇"
+}

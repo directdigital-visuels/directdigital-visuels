@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-15_linkedin_precommande-cafe",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Cafés · Niveau intermédiaire",
+   "title": "La file du matin ?<br><span class=\"hl\">Les commandes sont déjà prêtes</span>",
+   "chips": [
+    "Vos clients précommandent la veille, par créneau",
+    "Votre liste de préparation arrive avant l'ouverture",
+    "Un créneau trop chargé ? Vous êtes prévenu"
+   ],
+   "action": "Une automatisation, votre décision"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "name": "2026-12-15_reel_precommande-cafe",
+ "audio": true,
+ "cover": {
+  "kicker": "Cafés, bars du matin",
+  "title": "La file du matin ? <span>Les commandes sont déjà prêtes.</span>",
+  "tags": [
+   "Make + Google Sheets",
+   "Niveau intermédiaire"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/bg_bar.jpg",
+   "tag": "7 h 45",
+   "lines": [
+    "Dix personnes dans la file,",
+    "*et le train n'attend pas*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Cafés",
+   "lines": [
+    "Précommande du matin,",
+    "prête au bon créneau"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 5.0,
+   "title": "Ce qui tombe *la veille au soir*",
+   "notifs": [
+    {
+     "app": "Google Sheets",
+     "title": "Créneau 7 h 30",
+     "text": "2 cappuccinos, 1 croissant (exemple fictif)",
+     "time": "21 h 12"
+    },
+    {
+     "app": "Google Sheets",
+     "title": "Créneau 7 h 45",
+     "text": "1 flat white, 2 pains au chocolat",
+     "time": "21 h 40"
+    },
+    {
+     "app": "Gmail",
+     "title": "Liste de préparation",
+     "text": "12 commandes, triées par créneau",
+     "time": "6 h 30"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.2,
+   "theme": "light",
+   "kicker": "Niveau intermédiaire · Make",
+   "title": "La précommande *s'organise*",
+   "items": [
+    "Le client choisit sur un formulaire : produits et créneau",
+    "Make range la commande dans Google Sheets",
+    "Il reçoit une confirmation par e-mail",
+    "À 6 h 30, ta liste par créneau arrive sur ta tablette",
+    "Créneau trop chargé : tu es prévenu, tu décides"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.2,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Tout se prépare dans la file",
+     "Les pressés repartent",
+     "Tu cours derrière le comptoir"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Les sacs sont prêts au créneau",
+     "Le client entre et repart",
+     "La file avance plus vite"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Ton rush du matin,",
+    "*préparé la veille.*"
+   ],
+   "cta": "Envoie-le à ton barista",
+   "cta_icon": "send"
+  }
+ ]
+}

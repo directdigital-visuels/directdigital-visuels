@@ -1,0 +1,50 @@
+{
+ "name": "2026-12-16_carrousel_panne-service",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Objection fréquente",
+   "title": "« Et si ça plante en plein service ? » <span class=\"hl\">Bonne question.</span>",
+   "lead": "Ce qui est prévu quand une automatisation tombe en panne."
+  },
+  {
+   "type": "text",
+   "kicker": "Soyons honnêtes",
+   "title": "Oui, ça peut arriver",
+   "body": "Une connexion qui saute, un logiciel mis à jour, un mot de passe changé. Une automatisation peut s'arrêter. La vraie question, c'est : qu'est-ce qui se passe à ce moment-là ?"
+  },
+  {
+   "type": "text",
+   "kicker": "1 · Tu es prévenu",
+   "title": "Une alerte, pas un silence",
+   "body": "Make et n8n savent signaler un scénario qui échoue. Je règle l'alerte pour qu'elle arrive chez la bonne personne, par e-mail ou par SMS, au lieu de découvrir le problème trois jours après."
+  },
+  {
+   "type": "text",
+   "kicker": "2 · Le plan B est écrit",
+   "title": "La façon manuelle reste notée",
+   "body": "Pour chaque automatisation, une fiche simple dit comment faire à la main en attendant. Ton équipe sait quoi faire, même si je ne suis pas joignable."
+  },
+  {
+   "type": "text",
+   "kicker": "3 · Rien d'important n'en dépend seul",
+   "title": "Tes outils restent à leur place",
+   "body": "Tes réservations restent dans ton logiciel, ta caisse reste ta caisse. L'automatisation fait le lien entre eux : si elle s'arrête, tu retrouves ta façon de faire d'avant, pas un écran vide."
+  },
+  {
+   "type": "text",
+   "dark": true,
+   "kicker": "Ce qui reste humain",
+   "title": "Les décisions sensibles <span class=\"hl\">restent à toi</span>",
+   "body": "Allergènes, litiges, remboursements : c'est toujours toi. Une panne peut retarder un message, elle ne peut pas décider à ta place."
+  },
+  {
+   "type": "cta",
+   "kicker": "À garder",
+   "title": "Tu y penseras avant d'automatiser ?",
+   "lead": "Enregistre ce post pour vérifier ces trois points avec qui te propose une automatisation, moi compris.",
+   "action": "Enregistre ce post"
+  }
+ ]
+}

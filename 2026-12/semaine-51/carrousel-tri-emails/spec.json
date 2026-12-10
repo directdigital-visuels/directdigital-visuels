@@ -1,0 +1,83 @@
+{
+ "name": "2026-12-18_carrousel_tri-emails",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, hôtels · Démonstration",
+   "title": "Ta boîte mail <span class=\"hl\">triée avant ton arrivée.</span>",
+   "lead": "Démonstration d'une automatisation avancée que je mets en place. Exemple fictif."
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Le mail important, noyé entre deux pubs",
+   "body": "Une demande de groupe, une facture, une candidature, une réclamation, dix newsletters. Tout arrive au même endroit, et le tri se fait le soir, fatigué, ou pas du tout."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Chaque nouvel e-mail",
+   "problem": "tout attend que tu ouvres ta boîte.",
+   "actions": [
+    "Make ou n8n surveille ta boîte Gmail ou Outlook",
+    "Chaque nouveau message passe par le tri",
+    "Rien n'est supprimé, rien ne part tout seul"
+   ],
+   "tools": [
+    "Gmail ou Outlook",
+    "Make ou n8n"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "L'IA classe selon tes catégories",
+   "problem": "chaque mail demande une décision.",
+   "actions": [
+    "Réservation ou groupe, fournisseur, candidature, réclamation, publicité",
+    "Elle repère la date et le nombre de personnes",
+    "En cas de doute : « À voir », jamais un choix au hasard"
+   ],
+   "tools": [
+    "ChatGPT ou Claude"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Chaque mail à sa place",
+   "problem": "recopier, transférer, répondre à la main.",
+   "actions": [
+    "Une étiquette dans ta boîte, les factures vers ton comptable si tu le décides",
+    "Les demandes de groupe : un brouillon de réponse prêt",
+    "Les réclamations remontent en haut, sans réponse automatique"
+   ],
+   "tools": [
+    "Make ou n8n",
+    "Gmail ou Outlook",
+    "Google Sheets"
+   ],
+   "level": "Sur mesure"
+  },
+  {
+   "type": "text",
+   "dark": true,
+   "kicker": "Ce qui reste humain",
+   "title": "Le tri est automatique, <span class=\"hl\">les réponses sont à toi</span>",
+   "body": "Réclamations, remboursements, allergènes : aucune réponse ne part sans toi. Les brouillons attendent ta relecture, et tu peux corriger une catégorie à tout moment."
+  },
+  {
+   "type": "cta",
+   "kicker": "Pour ton établissement",
+   "title": "Tu veux une boîte mail triée chaque matin ?",
+   "lead": "Écris-moi en message privé, c'est moi, Yohan, qui réponds. On regarde si ça vaut le coup chez toi : parfois, la réponse est non.",
+   "action": "Écris-moi en message privé"
+  }
+ ]
+}

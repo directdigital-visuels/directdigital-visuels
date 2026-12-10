@@ -1,0 +1,84 @@
+{
+ "name": "2026-12-14_carrousel_candidatures",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, cafés, hôtels · Niveau intermédiaire",
+   "title": "Les candidatures pour la saison, <span class=\"hl\">rangées sans rien recopier.</span>",
+   "lead": "Une automatisation en 4 temps : déclencheur, règles, action, et ta décision.",
+   "swipe": "Glisse pour voir comment"
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Des CV partout, des réponses oubliées",
+   "body": "Entre ta boîte mail, les messages Instagram et les CV papier au comptoir, tu ne sais plus qui est disponible quand. Et les bons profils partent ailleurs pendant que tu cherches."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Une candidature arrive dans Gmail",
+   "problem": "les candidatures se mélangent avec le reste.",
+   "actions": [
+    "Une adresse ou un libellé « Candidatures » dans Gmail ou Outlook",
+    "Les CV papier : une photo envoyée à la même adresse",
+    "Make surveille cette boîte à ta place"
+   ],
+   "tools": [
+    "Gmail ou Outlook",
+    "Make"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "L'IA lit, elle ne juge pas",
+   "problem": "relire chaque CV pour retrouver les dates.",
+   "actions": [
+    "L'IA extrait le poste, les disponibilités, l'expérience et le contact",
+    "Elle ne note pas et n'écarte personne",
+    "Si une info manque, la case reste vide"
+   ],
+   "tools": [
+    "ChatGPT ou Claude",
+    "Make"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Une ligne par candidat dans un tableau",
+   "problem": "personne ne reçoit de réponse.",
+   "actions": [
+    "Google Sheets se remplit, avec le lien vers le CV",
+    "Le candidat reçoit un accusé de réception que tu as écrit",
+    "Tu filtres par poste et par disponibilité"
+   ],
+   "tools": [
+    "Google Sheets",
+    "Gmail ou Outlook"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "text",
+   "dark": true,
+   "kicker": "Ce qui reste humain",
+   "title": "Le tableau range, <span class=\"hl\">toi tu choisis</span>",
+   "body": "Tu lis les CV, tu appelles, tu décides. Préviens les candidats que leurs données sont conservées pour le recrutement, et supprime celles des candidats non retenus après le délai que tu t'es fixé."
+  },
+  {
+   "type": "cta",
+   "kicker": "À partager",
+   "title": "Tu connais un gérant qui recrute pour la saison ?",
+   "lead": "Envoie-lui ce post, il lui fera gagner ses soirées de tri.",
+   "action": "Envoie ce post"
+  }
+ ]
+}

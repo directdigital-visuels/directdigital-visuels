@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-17_linkedin_releves-temperature",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants, cafés, hôtels · Niveau intermédiaire",
+   "title": "Relevés de température :<br><span class=\"hl\">l'alerte avant le problème</span>",
+   "chips": [
+    "Un QR code sur chaque frigo, un relevé daté",
+    "Une alerte si la température dépasse votre seuil",
+    "Un rappel si un relevé est oublié"
+   ],
+   "action": "L'action corrective reste humaine"
+  }
+ ]
+}
