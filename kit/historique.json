@@ -1184,5 +1184,145 @@
   "fichiers": [
    "2026-12/semaine-51/stories/2026-12-18_story_boite-mail.png"
   ]
+ },
+ {
+  "date": "2026-12-21T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel",
+  "sujet": "Pertes en cuisine : QR code près de la poubelle → Google Forms (produit, quantité, raison) → Google Sheets × prix d'achat, rouge si jeté 3 fois → résumé IA le lundi via Make, le chef et le gérant décident (niveau intermédiaire, CTA « Enregistre ce post »)",
+  "uuids": [
+   "-3259980241810993634",
+   "-2806481870479798824"
+  ],
+  "fichiers": "2026-12/semaine-52/carrousel-pertes-cuisine/"
+ },
+ {
+  "date": "2026-12-21T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story à sondage (notification, autoPublish false)",
+  "sujet": "Story sondage : ce que tu jettes en fin de service, tu le notes ?",
+  "uuids": [
+   "-4568234169167101680"
+  ],
+  "fichiers": [
+   "2026-12/semaine-52/stories/2026-12-21_story_pertes.png"
+  ]
+ },
+ {
+  "date": "2026-12-22T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : plat épuisé, la salle le sait avant de le vendre",
+  "uuids": [
+   "43839276507938964"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-22_linkedin_plat-epuise_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-22T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Plat épuisé : formulaire en cuisine → Make → groupe Telegram de la salle (plat de remplacement) → rupture notée dans Google Sheets, menu en ligne masqué si l'outil le permet (réel hybride v2, niveau intermédiaire, accroche chef au téléphone)",
+  "uuids": [
+   "-3148805650249071024",
+   "8729930279738167278"
+  ],
+  "fichiers": "2026-12/semaine-52/reel-plat-epuise/"
+ },
+ {
+  "date": "2026-12-23T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (preuve)",
+  "sujet": "Objection « je suis trop petit pour ça » : le critère est la répétition, pas la taille ; une tâche, outils existants, coût connu avant (CTA « Envoie ce post »)",
+  "uuids": [
+   "5038843673804294986",
+   "-4577251875960959025"
+  ],
+  "fichiers": "2026-12/semaine-52/carrousel-trop-petit/"
+ },
+ {
+  "date": "2026-12-23T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : vous êtes combien à faire tourner ton établissement ?",
+  "uuids": [
+   "5212021041379754659"
+  ],
+  "fichiers": [
+   "2026-12/semaine-52/stories/2026-12-23_story_taille-equipe.png"
+  ]
+ },
+ {
+  "date": "2026-12-24T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : petits hôtels, après le départ, un merci automatique",
+  "uuids": [
+   "2361377008726330332"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-24_linkedin_apres-depart-hotel_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-24T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Petit hôtel : message après le départ (logiciel s'il le permet → Make/n8n → merci signé le lendemain → l'IA repère oubli ou reproche, l'équipe répond ; même lien d'avis pour tous, promos seulement avec accord) (réel hybride v2, niveau avancé, accroche avatar espresso)",
+  "uuids": [
+   "2891165293160582798",
+   "1344494706622152901"
+  ],
+  "fichiers": "2026-12/semaine-52/reel-apres-depart-hotel/"
+ },
+ {
+  "date": "2026-12-25T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (décision)",
+  "sujet": "Renfort en salle : le mercredi, Make/n8n réunit couverts réservés, météo et agenda → Google Sheets (couverts par serveur, semaines passées, terrasse) → proposition par service + brouillon aux extras, le gérant décide (démonstration avancée, exemple fictif, CTA « écris-moi en message privé »)",
+  "uuids": [
+   "-1826299266654188367",
+   "-9097729427276084369"
+  ],
+  "fichiers": "2026-12/semaine-52/carrousel-renfort-salle/"
+ },
+ {
+  "date": "2026-12-25T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question (Noël) : pour le soir du 31, tu prévois ton équipe au feeling ou aux résas ?",
+  "uuids": [
+   "-7165471881067674912"
+  ],
+  "fichiers": [
+   "2026-12/semaine-52/stories/2026-12-25_story_equipe-31.png"
+  ]
  }
 ]
