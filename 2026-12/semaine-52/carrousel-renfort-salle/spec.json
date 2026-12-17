@@ -1,0 +1,82 @@
+{
+ "name": "2026-12-25_carrousel_renfort-salle",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, bars · Démonstration",
+   "title": "Combien en salle samedi ? <span class=\"hl\">Une proposition chaque mercredi.</span>",
+   "lead": "Démonstration d'une automatisation avancée que je mets en place. Exemple fictif."
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Débordés le samedi, trop nombreux le mardi",
+   "body": "Les réservations d'un côté, la météo de l'autre, un match que tu avais oublié. Tu prévois l'équipe de mémoire, et tu ajustes en plein service."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Mercredi, 9 h : tout est réuni",
+   "problem": "les infos sont à trois endroits.",
+   "actions": [
+    "Les couverts réservés, si ton logiciel le permet, sinon un export",
+    "La météo prévue pour le week-end",
+    "Ton agenda : match, marché, vacances scolaires"
+   ],
+   "tools": [
+    "Make ou n8n",
+    "Google Agenda"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "Tes repères, écrits une fois",
+   "problem": "tout est dans ta tête.",
+   "actions": [
+    "Ton nombre de couverts par serveur",
+    "Comparaison avec les semaines passées",
+    "La terrasse ne compte que si la météo le permet"
+   ],
+   "tools": [
+    "Google Sheets"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Une proposition par service",
+   "problem": "le manque se voit le soir même.",
+   "actions": [
+    "Un e-mail : « Samedi, 1 renfort conseillé »",
+    "L'écart avec ton planning est signalé",
+    "Un brouillon de message à tes extras est prêt"
+   ],
+   "tools": [
+    "Make ou n8n",
+    "Gmail ou Outlook"
+   ],
+   "level": "Sur mesure"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "Une proposition, <span class=\"hl\">pas un planning</span>",
+   "body": "Qui travaille, c'est toi qui le décides. Contrats, repos, délais pour prévenir l'équipe : tu vérifies avant de changer quoi que ce soit.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "Pour ton établissement",
+   "title": "Tu veux prévoir ton équipe sans deviner ?",
+   "lead": "Écris-moi en message privé, c'est moi, Yohan, qui réponds. On regarde si ça vaut le coup chez toi : parfois, la réponse est non.",
+   "action": "Écris-moi en message privé"
+  }
+ ]
+}

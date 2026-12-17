@@ -1,0 +1,83 @@
+{
+ "name": "2026-12-21_carrousel_pertes-cuisine",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, cafés · Niveau intermédiaire",
+   "title": "Ce que tu jettes en cuisine, <span class=\"hl\">chiffré chaque lundi.</span>",
+   "lead": "Une automatisation en 4 temps : déclencheur, règles, action, et ta décision.",
+   "swipe": "Glisse pour voir comment"
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "La poubelle ne fait pas de rapport",
+   "body": "Un fond de sauce, six desserts, une salade oubliée au fond du frigo : en fin de service, personne ne note. Tu ne sais pas ce que ça te coûte, ni pourquoi ça revient."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Un scan au moment de jeter",
+   "problem": "en fin de service, personne n'écrit.",
+   "actions": [
+    "Un QR code près de la poubelle ouvre un formulaire",
+    "Trois réponses : le produit, la quantité, la raison",
+    "Raisons en liste : périmé, trop préparé, erreur, retour d'assiette"
+   ],
+   "tools": [
+    "Google Forms",
+    "QR code"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "Le tableau met un prix dessus",
+   "problem": "« un peu de pertes », ça ne dit rien.",
+   "actions": [
+    "Google Sheets : quantité × ton prix d'achat",
+    "Il regroupe par produit et par raison",
+    "Jeté trois fois dans la semaine : case rouge"
+   ],
+   "tools": [
+    "Google Sheets"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Cinq lignes, le lundi à 9 h",
+   "problem": "un tableau que personne n'ouvre.",
+   "actions": [
+    "Make lit le tableau chaque lundi",
+    "ChatGPT ou Claude rédige un résumé court",
+    "Les calculs restent dans Google Sheets"
+   ],
+   "tools": [
+    "Make",
+    "ChatGPT ou Claude"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "Le tableau montre, <span class=\"hl\">toi tu décides</span>",
+   "body": "Réduire une portion, commander moins, changer la carte : c'est ton choix et celui de ton chef. Et pas de prénom dans le formulaire : on suit les produits, pas les personnes.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "À garder",
+   "title": "À lancer en janvier, au calme ?",
+   "lead": "Enregistre ce post et commence par une seule famille de produits : les desserts, par exemple.",
+   "action": "Enregistre ce post"
+  }
+ ]
+}

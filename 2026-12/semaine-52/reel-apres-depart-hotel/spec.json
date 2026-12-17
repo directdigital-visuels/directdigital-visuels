@@ -1,0 +1,99 @@
+{
+ "name": "2026-12-24_reel_apres-depart-hotel",
+ "audio": true,
+ "cover": {
+  "kicker": "Petits hôtels",
+  "title": "Le client est parti ? <span>Le merci part tout seul.</span>",
+  "tags": [
+   "Make + IA",
+   "Niveau avancé"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/avatar-espresso-bar.jpg",
+   "tag": "Jour de départ, 11 h",
+   "lines": [
+    "Ton client a rendu sa clé.",
+    "*Et après, plus rien ?*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Petits hôtels",
+   "lines": [
+    "Le message",
+    "d'après le départ"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 5.6,
+   "title": "Ce que reçoit *ton client*",
+   "name": "Petit hôtel (exemple fictif)",
+   "sub": "SMS",
+   "messages": [
+    {
+     "side": "in",
+     "text": "Merci pour votre séjour ! Un oubli ? Répondez ici."
+    },
+    {
+     "side": "out",
+     "text": "Mon chargeur !"
+    },
+    {
+     "side": "in",
+     "text": "Je regarde. Inès, réception"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.6,
+   "theme": "light",
+   "kicker": "Niveau avancé · Make ou n8n",
+   "title": "Le départ *lance la suite*",
+   "items": [
+    "Départ lu dans ton logiciel, s'il le permet",
+    "Le lendemain, un merci signé",
+    "L'IA repère un oubli ou un reproche, tu réponds",
+    "Le lien d'avis : le même pour tous, sans trier",
+    "Une promo ? Avec son accord"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.2,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Le merci, quand on y pense",
+     "L'objet oublié attend",
+     "L'avis, jamais demandé"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Un merci après chaque séjour",
+     "L'équipe est alertée",
+     "L'avis demandé à tous"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Le séjour est fini,",
+    "*pas la relation.*"
+   ],
+   "cta": "Envoie-le à un hôtelier",
+   "cta_icon": "send"
+  }
+ ]
+}

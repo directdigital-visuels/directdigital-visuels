@@ -1,0 +1,50 @@
+{
+ "name": "2026-12-23_carrousel_trop-petit",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Objection fréquente",
+   "title": "« Trop petit pour automatiser ? » <span class=\"hl\">Pas forcément.</span>",
+   "lead": "Le bon critère n'est pas la taille de ton établissement."
+  },
+  {
+   "type": "text",
+   "kicker": "Soyons honnêtes",
+   "title": "Parfois, c'est vrai",
+   "body": "Si une tâche te prend cinq minutes par mois, l'automatiser ne sert à rien. Je préfère te le dire avant de commencer."
+  },
+  {
+   "type": "text",
+   "kicker": "1 · Le vrai critère",
+   "title": "Ce n'est pas la taille, c'est la répétition",
+   "body": "La même tâche, plusieurs fois par semaine, toujours dans le même ordre : c'est elle qu'il faut regarder. Que vous soyez deux ou vingt."
+  },
+  {
+   "type": "text",
+   "kicker": "2 · Petit, ça aide",
+   "title": "Personne à qui passer la paperasse",
+   "body": "Dans une petite équipe, c'est toi qui réponds, qui recopies et qui relances. Et il y a moins d'outils à relier, moins de monde à former."
+  },
+  {
+   "type": "text",
+   "kicker": "3 · Le bon format",
+   "title": "Une tâche, tes outils, un coût connu",
+   "body": "On part de ce que tu as déjà : Gmail, Google Sheets, ton logiciel de réservation. Make a une offre gratuite limitée, d'autres services sont payants : tu le sais avant."
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "L'accueil, <span class=\"hl\">ça ne s'automatise pas</span>",
+   "body": "Les habitués, les allergènes, un client mécontent : c'est toi. C'est même pour ça qu'on enlève le reste.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "À partager",
+   "title": "Tu connais un gérant qui fait tout lui-même ?",
+   "lead": "Envoie-lui ce post : il pense peut-être que son établissement est trop petit.",
+   "action": "Envoie ce post"
+  }
+ ]
+}

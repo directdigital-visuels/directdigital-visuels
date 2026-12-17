@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-22_linkedin_plat-epuise",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants · Niveau intermédiaire",
+   "title": "Plat épuisé :<br><span class=\"hl\">la salle le sait avant de le vendre</span>",
+   "chips": [
+    "La cuisine le signale en un geste",
+    "La salle reçoit l'alerte sur Telegram",
+    "Chaque rupture est notée, avec l'heure"
+   ],
+   "action": "La carte reste votre décision"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "2026-12-21_story_pertes",
+ "bg": "../../../kit/brand/story-bg/avatar-telephone-cuisine.jpg",
+ "tag": "Question du soir 👀",
+ "lines": [
+  "Ce que tu jettes",
+  "en fin de service,",
+  "tu le notes ?"
+ ],
+ "hl": "tu le notes",
+ "foot": "Vote au-dessus ou réponds-moi en message 👆",
+ "sticker_space": true
+}

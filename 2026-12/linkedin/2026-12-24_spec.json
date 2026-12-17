@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-24_linkedin_apres-depart-hotel",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Petits hôtels · Niveau avancé",
+   "title": "Après le départ,<br><span class=\"hl\">un merci automatique</span>",
+   "chips": [
+    "Un message signé, le lendemain du séjour",
+    "Un oubli ou un reproche ? Votre équipe est alertée",
+    "Le même lien d'avis pour tous, sans trier"
+   ],
+   "action": "Votre équipe répond, pas l'IA"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "name": "2026-12-22_reel_plat-epuise",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants",
+  "title": "Plat épuisé ? <span>La salle le sait avant de le vendre.</span>",
+  "tags": [
+   "Make + Telegram",
+   "Niveau intermédiaire"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/chef-au-telephone-cuisine.jpg",
+   "tag": "Vendredi, 21 h",
+   "lines": [
+    "Plus une seule dorade,",
+    "*et la salle en vend encore*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Restaurants",
+   "lines": [
+    "Plat épuisé :",
+    "la salle prévenue"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 5.0,
+   "title": "Pendant *le service*",
+   "notifs": [
+    {
+     "app": "Telegram · Salle",
+     "title": "Dorade épuisée",
+     "text": "À proposer : le lieu noir (exemple fictif)",
+     "time": "21 h 02"
+    },
+    {
+     "app": "Telegram · Salle",
+     "title": "Plus que 3 tartes au citron",
+     "text": "À annoncer avant la commande",
+     "time": "21 h 20"
+    },
+    {
+     "app": "Gmail",
+     "title": "Récap du service",
+     "text": "2 plats épuisés, avec l'heure",
+     "time": "23 h 45"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.2,
+   "theme": "light",
+   "kicker": "Niveau intermédiaire · Make",
+   "title": "L'info *passe toute seule*",
+   "items": [
+    "La cuisine touche le plat sur un formulaire",
+    "Make prévient le groupe Telegram de la salle",
+    "Google Sheets note le plat et l'heure",
+    "Menu en ligne masqué, si ton outil le permet",
+    "Le lendemain, c'est toi qui remets le plat"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.2,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "On crie au passe",
+     "La table a déjà choisi",
+     "Le serveur revient s'excuser"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Un geste en cuisine",
+     "Toute la salle est prévenue",
+     "On propose autre chose"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "La salle le sait",
+    "*avant de vendre.*"
+   ],
+   "cta": "Envoie-le à ton chef de salle",
+   "cta_icon": "send"
+  }
+ ]
+}
