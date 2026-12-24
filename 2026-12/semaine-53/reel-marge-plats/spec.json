@@ -1,0 +1,103 @@
+{
+ "name": "2026-12-31_reel_marge-plats",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants",
+  "title": "Le beurre augmente ? <span>Ta marge est surveillée.</span>",
+  "tags": [
+   "Make + IA + Sheets",
+   "Niveau avancé"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/bg_bar.jpg",
+   "tag": "Janvier, nouveaux tarifs",
+   "lines": [
+    "Le beurre a augmenté.",
+    "*Ton plat rapporte combien ?*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Restaurants",
+   "lines": [
+    "Ta marge,",
+    "surveillée"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 5.0,
+   "title": "Quand un prix *bouge*",
+   "notifs": [
+    {
+     "app": "Gmail",
+     "title": "Facture fournisseur reçue",
+     "text": "L'IA lit les prix du PDF",
+     "time": "9 h 10"
+    },
+    {
+     "app": "Google Sheets",
+     "title": "Prix du beurre mis à jour",
+     "text": "Fiches techniques recalculées",
+     "time": "9 h 11"
+    },
+    {
+     "app": "Alerte marge",
+     "title": "Tarte fine : au-dessus de ton seuil",
+     "text": "À vérifier (exemple fictif)",
+     "time": "9 h 12"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.4,
+   "theme": "light",
+   "kicker": "Niveau avancé · Make",
+   "title": "La chaîne *complète*",
+   "items": [
+    "La facture arrive par e-mail",
+    "L'IA lit les prix, tu valides les écarts",
+    "Google Sheets met à jour tes fiches techniques",
+    "Alerte si un plat dépasse ton seuil",
+    "Le prix de carte, c'est toi qui décides"
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 4.0,
+   "title": "Avant, *après*",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Tu recalcules une fois par an",
+     "La hausse passe inaperçue",
+     "Tu la vois au bilan"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Chaque facture met à jour",
+     "Le plat touché est signalé",
+     "Tu ajustes quand tu veux"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Ta marge,",
+    "*vue à chaque facture.*"
+   ],
+   "cta": "Envoie-le à ton chef",
+   "cta_icon": "send"
+  }
+ ]
+}

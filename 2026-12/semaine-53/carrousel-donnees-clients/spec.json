@@ -1,0 +1,78 @@
+{
+ "name": "2026-12-30_carrousel_donnees-clients",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Objection fréquente",
+   "title": "« Et les données de mes clients, <span class=\"hl\">elles vont où ?</span> »",
+   "lead": "Bonne question. Voici les trois règles que j'applique avant de brancher quoi que ce soit.",
+   "swipe": "Glisse pour voir les règles"
+  },
+  {
+   "type": "text",
+   "kicker": "La vraie inquiétude",
+   "title": "Une automatisation fait circuler des infos",
+   "body": "Un nom, un numéro, une date de réservation passent d'un outil à l'autre. C'est normal de vouloir savoir où elles vont, qui les voit, et combien de temps elles restent."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Règle 1 · Le minimum",
+   "title": "N'envoyer que ce qui sert",
+   "problem": "par habitude, on envoie tout le message à l'IA.",
+   "actions": [
+    "Pour trier un e-mail, l'IA n'a pas besoin du numéro de téléphone",
+    "Pas de paiement ni de données de santé dans l'automatisation",
+    "Les allergies : toujours traitées par une personne"
+   ],
+   "tools": [
+    "Make ou n8n"
+   ]
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Règle 2 · Tes comptes",
+   "title": "Tout est à ton nom",
+   "problem": "un prestataire qui garde les accès, c'est un risque.",
+   "actions": [
+    "Google, Make, ChatGPT ou Claude : des comptes à ton nom",
+    "Tu peux retirer mon accès quand tu veux",
+    "Une page liste chaque outil et ce qu'il voit"
+   ],
+   "tools": [
+    "Tes comptes"
+   ]
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Règle 3 · Les réglages",
+   "title": "Vérifier ce que chaque outil garde",
+   "problem": "chaque outil a ses propres règles.",
+   "actions": [
+    "Choisir, quand l'outil le propose, le réglage où tes données n'entraînent pas l'IA",
+    "Effacer les lignes du tableau qui ne servent plus",
+    "Le dire à tes clients dans ta mention d'information"
+   ],
+   "tools": [
+    "Réglages des outils"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Ce que je ne fais pas",
+   "title": "Je ne suis pas juriste, <span class=\"hl\">mais je te montre tout</span>",
+   "body": "Avant de commencer, tu vois quelles données passent où. Pour une question juridique sur le RGPD, la CNIL publie un guide pour les petites entreprises, et ton avocat ou ton comptable reste le bon interlocuteur.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "À garder",
+   "title": "Avant de brancher un outil",
+   "lead": "Enregistre ce post et relis ces trois règles le jour où tu te lances.",
+   "action": "Enregistre ce post"
+  }
+ ]
+}

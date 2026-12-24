@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-29_linkedin_reservations-eparpillees",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants · Niveau intermédiaire",
+   "title": "Réservations éparpillées :<br><span class=\"hl\">un seul tableau</span>",
+   "chips": [
+    "Instagram, e-mail et site réunis par Make",
+    "L'IA relève la date, l'heure et le nombre",
+    "Chaque demande devient une ligne à confirmer"
+   ],
+   "action": "La confirmation reste la vôtre"
+  }
+ ]
+}

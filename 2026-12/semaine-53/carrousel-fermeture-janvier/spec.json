@@ -1,0 +1,85 @@
+{
+ "name": "2026-12-28_carrousel_fermeture-janvier",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, cafés, hôtels · Niveau intermédiaire",
+   "title": "Tu fermes en janvier ? <span class=\"hl\">Les demandes t'attendent, rangées.</span>",
+   "lead": "Une automatisation en 4 temps : déclencheur, règles, action, et ta décision au retour.",
+   "swipe": "Glisse pour voir comment"
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Fermé ne veut pas dire silencieux",
+   "body": "Pendant tes congés, les messages continuent : réservations pour février, groupes, bons cadeaux. Au retour, tu remontes trois boîtes de réception, et certains clients ont déjà réservé ailleurs."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Un message arrive pendant la fermeture",
+   "problem": "personne ne regarde les messages pendant les congés.",
+   "actions": [
+    "Gmail : la réponse d'absence donne la date de réouverture",
+    "Instagram : ManyChat répond avec les mêmes infos",
+    "Chaque nouvel e-mail ou message part dans Make"
+   ],
+   "tools": [
+    "Gmail",
+    "ManyChat",
+    "Make"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "L'IA trie, sans répondre à ta place",
+   "problem": "tout arrive mélangé : réservations, groupes, publicités.",
+   "actions": [
+    "ChatGPT ou Claude classe : réservation, groupe, bon cadeau, autre",
+    "Il relève la date souhaitée et le nombre de personnes",
+    "En cas de doute : « À voir », jamais deviné"
+   ],
+   "tools": [
+    "Make",
+    "ChatGPT ou Claude"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Un tableau prêt pour ton retour",
+   "problem": "au retour, tu ne sais pas par où commencer.",
+   "actions": [
+    "Google Sheets : une ligne par demande, avec le lien du message",
+    "Trié par date souhaitée, les plus proches en haut",
+    "Un brouillon de réponse prêt pour chaque réservation"
+   ],
+   "tools": [
+    "Google Sheets",
+    "Gmail"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "Au retour, <span class=\"hl\">c'est toi qui confirmes</span>",
+   "body": "L'automatisation ne réserve rien et ne promet rien : elle range. Tu regardes ton planning, tu confirmes dans ton logiciel de réservation, tu relis le brouillon avant de l'envoyer. Les réclamations, tu les traites toi-même.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "À partager",
+   "title": "Ton associé part aussi en congés ?",
+   "lead": "Envoie-lui ce post : vous saurez qui répond à quoi en rentrant.",
+   "action": "Envoie ce post"
+  }
+ ]
+}

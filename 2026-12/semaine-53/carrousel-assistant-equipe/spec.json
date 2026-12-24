@@ -1,0 +1,83 @@
+{
+ "name": "2027-01-01_carrousel_assistant-equipe",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, hôtels · Démonstration",
+   "title": "« La caisse, on la ferme comment ? » <span class=\"hl\">L'équipe trouve sans t'appeler.</span>",
+   "lead": "Démonstration d'une automatisation avancée que je mets en place. Exemple fictif."
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Toujours les mêmes questions, toujours à toi",
+   "body": "Ouverture, fermeture de caisse, nettoyage de la machine à café, réception d'une livraison : un nouvel extra demande, et tu réponds au téléphone, même pendant ton jour de repos."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Une question dans Telegram",
+   "problem": "tes consignes sont dans ta tête ou dans un classeur.",
+   "actions": [
+    "Tu écris tes procédures dans un Google Doc, une par titre",
+    "L'équipe pose sa question dans un groupe Telegram",
+    "n8n reçoit la question et cherche dans le document"
+   ],
+   "tools": [
+    "Google Docs",
+    "Telegram",
+    "n8n"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "Il répond seulement avec tes consignes",
+   "problem": "une IA qui invente, c'est pire que pas de réponse.",
+   "actions": [
+    "ChatGPT ou Claude répond à partir du document et cite la procédure",
+    "Rien trouvé : « Je ne sais pas, demande au gérant »",
+    "Allergènes, argent, sécurité : il renvoie toujours vers toi"
+   ],
+   "tools": [
+    "ChatGPT ou Claude (offre payante)"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · Le contrôle",
+   "title": "Tu vois ce qui manque",
+   "problem": "les trous dans les consignes restent invisibles.",
+   "actions": [
+    "Chaque question est notée dans Google Sheets",
+    "Les « je ne sais pas » arrivent dans un résumé le lundi",
+    "Tu complètes le document : la réponse sert à tous"
+   ],
+   "tools": [
+    "Google Sheets",
+    "n8n"
+   ],
+   "level": "Sur mesure"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "Le document, <span class=\"hl\">c'est toi qui l'écris</span>",
+   "body": "L'assistant ne sait que ce que tu lui as donné. Tu relis les consignes, tu décides ce qu'il peut dire, et pour tout le reste, l'équipe t'appelle comme avant.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "Pour ton établissement",
+   "title": "Tu veux que ton équipe t'appelle moins ?",
+   "lead": "Écris-moi en message privé, c'est moi, Yohan, qui réponds. On regarde si ça vaut le coup chez toi : parfois, la réponse est non.",
+   "action": "Écris-moi en message privé"
+  }
+ ]
+}

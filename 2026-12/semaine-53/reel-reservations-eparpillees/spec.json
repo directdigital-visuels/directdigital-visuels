@@ -1,0 +1,99 @@
+{
+ "name": "2026-12-29_reel_reservations-eparpillees",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants",
+  "title": "Résas éparpillées ? <span>Un seul tableau.</span>",
+  "tags": [
+   "ManyChat + Make",
+   "Niveau intermédiaire"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/avatar-telephone-cuisine.jpg",
+   "tag": "Mardi, 16 h",
+   "lines": [
+    "Insta, mail, téléphone…",
+    "*j'ai oublié laquelle ?*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Restaurants",
+   "lines": [
+    "Tes réservations",
+    "au même endroit"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 5.0,
+   "title": "Trois canaux, *trois boîtes*",
+   "notifs": [
+    {
+     "app": "Instagram",
+     "title": "Table pour 4 samedi ?",
+     "text": "Message privé (exemple fictif)",
+     "time": "15 h 42"
+    },
+    {
+     "app": "Gmail",
+     "title": "Réservation le 31 janvier",
+     "text": "6 personnes, un anniversaire",
+     "time": "15 h 51"
+    },
+    {
+     "app": "Formulaire du site",
+     "title": "Groupe de 12 en février",
+     "text": "Date à confirmer",
+     "time": "16 h 05"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 6.2,
+   "theme": "light",
+   "kicker": "Niveau intermédiaire · Make",
+   "title": "Tout arrive *dans un tableau*",
+   "items": [
+    "ManyChat transmet les messages Instagram à Make",
+    "Make surveille aussi ta boîte mail",
+    "L'IA relève la date, l'heure et le nombre",
+    "Une ligne par demande dans Google Sheets",
+    "Toi, tu confirmes dans ton logiciel de résa"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 4.2,
+   "title": "Le client *sait que c'est noté*",
+   "name": "Instagram",
+   "sub": "exemple fictif",
+   "messages": [
+    {
+     "side": "in",
+     "text": "Bonsoir, une table pour 4 samedi à 20 h ?"
+    },
+    {
+     "side": "out",
+     "text": "Bien reçu ! On vous confirme la table avant ce soir."
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "lines": [
+    "Plus de résa perdue",
+    "*entre deux boîtes.*"
+   ],
+   "cta": "Envoie-le à ton associé",
+   "cta_icon": "send"
+  }
+ ]
+}

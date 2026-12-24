@@ -1,0 +1,12 @@
+{
+ "name": "2027-01-01_story_questions-equipe",
+ "bg": "../../../kit/brand/story-bg/avatar-telephone-cuisine.jpg",
+ "tag": "Bonne année 🥂",
+ "lines": [
+  "Quelle question",
+  "ton équipe te pose",
+  "dix fois par semaine ?"
+ ],
+ "hl": "dix fois",
+ "foot": "Réponds-moi en message 👇"
+}

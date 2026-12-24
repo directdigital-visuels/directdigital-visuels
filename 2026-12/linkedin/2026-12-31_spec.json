@@ -1,0 +1,17 @@
+{
+ "name": "2026-12-31_linkedin_marge-plats",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants · Niveau avancé",
+   "title": "Un prix fournisseur bouge :<br><span class=\"hl\">la marge est recalculée</span>",
+   "chips": [
+    "L'IA lit les prix de la facture",
+    "Les fiches techniques se mettent à jour",
+    "Une alerte quand un plat passe votre seuil"
+   ],
+   "action": "Le prix de carte reste votre décision"
+  }
+ ]
+}
