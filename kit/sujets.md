@@ -35,6 +35,10 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [x] Plat épuisé : la cuisine le signale, la salle est prévenue sur Telegram (Reel, 22/12)
 - [x] Hôtel : message après le départ (remerciement + demande d'avis), règles de consentement (Reel, 24/12)
 - [x] Renfort en salle : réservations + météo + agenda → proposition par service chaque mercredi (carrousel décision, 25/12)
+- [x] Fermeture de janvier : réponse d'absence + demandes rangées dans un tableau pour le retour (carrousel, 28/12)
+- [x] Réservations éparpillées (Instagram, e-mail, site) → un seul tableau « à confirmer » (Reel, 29/12)
+- [x] Marge des plats : facture fournisseur lue par l'IA → fiches techniques recalculées → alerte au-dessus du seuil (Reel, 31/12)
+- [x] Assistant interne de l'équipe : questions sur Telegram, réponses tirées des procédures écrites du gérant (carrousel décision, 01/01)
 
 ## Comprendre l'IA (version CHR)
 - [x] IA, automatisation, agent IA : version restaurant (Reel, 21/10)
@@ -63,6 +67,7 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [x] Objection : « Mes clients vont sentir que c'est un robot » (carrousel preuve, 02/12)
 - [x] Objection : « Et si ça plante en plein service ? » (carrousel preuve, 16/12)
 - [x] Objection : « Je suis trop petit pour ça » (carrousel preuve, 23/12)
+- [x] Objection : « Et les données de mes clients, elles vont où ? » (carrousel preuve, 30/12)
 - [ ] Coulisses : une automatisation montée par Yohan, étape par étape (capture réelle à fournir)
 - [ ] Une question réellement posée par un gérant cette semaine (à fournir par Yohan)
 

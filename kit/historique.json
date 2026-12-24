@@ -1324,5 +1324,145 @@
   "fichiers": [
    "2026-12/semaine-52/stories/2026-12-25_story_equipe-31.png"
   ]
+ },
+ {
+  "date": "2026-12-28T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel",
+  "sujet": "Fermeture de janvier : réponse d'absence Gmail + ManyChat → Make → l'IA classe (réservation, groupe, bon cadeau, autre ; doute = « À voir ») → Google Sheets trié par date + brouillons, le gérant confirme au retour (niveau intermédiaire, CTA « Envoie ce post »)",
+  "uuids": [
+   "-8045835857921225972",
+   "8304708165805228487"
+  ],
+  "fichiers": "2026-12/semaine-53/carrousel-fermeture-janvier/"
+ },
+ {
+  "date": "2026-12-28T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story à sondage (notification, autoPublish false)",
+  "sujet": "Story sondage : en janvier, tu fermes quelques jours pour souffler ?",
+  "uuids": [
+   "-5028812658666287377"
+  ],
+  "fichiers": [
+   "2026-12/semaine-53/stories/2026-12-28_story_fermeture.png"
+  ]
+ },
+ {
+  "date": "2026-12-29T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : réservations éparpillées, un seul tableau",
+  "uuids": [
+   "-3673946448117871486"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-29_linkedin_reservations-eparpillees_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-29T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Réservations éparpillées : ManyChat (Instagram) + Gmail + formulaire du site → Make → l'IA relève date, heure, couverts → Google Sheets « à confirmer », accusé de réception, confirmation humaine dans le logiciel (réel hybride v2, niveau intermédiaire, accroche avatar téléphone cuisine)",
+  "uuids": [
+   "3042125600742785791",
+   "8810716365789415391"
+  ],
+  "fichiers": "2026-12/semaine-53/reel-reservations-eparpillees/"
+ },
+ {
+  "date": "2026-12-30T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (preuve)",
+  "sujet": "Objection « et les données de mes clients, elles vont où ? » : le minimum envoyé à l'IA, comptes au nom du gérant, réglages et effacement, renvoi au guide CNIL (CTA « Enregistre ce post »)",
+  "uuids": [
+   "5124002404168190963",
+   "6351752905193311328"
+  ],
+  "fichiers": "2026-12/semaine-53/carrousel-donnees-clients/"
+ },
+ {
+  "date": "2026-12-30T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : les résas de tes clients, tu les notes où ?",
+  "uuids": [
+   "3062194809635621384"
+  ],
+  "fichiers": [
+   "2026-12/semaine-53/stories/2026-12-30_story_donnees.png"
+  ]
+ },
+ {
+  "date": "2026-12-31T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : un prix fournisseur bouge, la marge est recalculée",
+  "uuids": [
+   "-3095856759016305158"
+  ],
+  "fichiers": [
+   "2026-12/linkedin/2026-12-31_linkedin_marge-plats_1.png"
+  ]
+ },
+ {
+  "date": "2026-12-31T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Marge des plats : facture fournisseur par e-mail → Make → l'IA lit les prix → écarts validés par un humain → Google Sheets recalcule les fiches techniques → alerte au-dessus du seuil, le gérant fixe le prix de carte (réel hybride v2, niveau avancé, accroche bg_bar)",
+  "uuids": [
+   "-2825990780084469326",
+   "1894655819215619379"
+  ],
+  "fichiers": "2026-12/semaine-53/reel-marge-plats/"
+ },
+ {
+  "date": "2027-01-01T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (décision)",
+  "sujet": "Assistant interne de l'équipe : procédures dans un Google Doc → question dans Telegram → n8n + ChatGPT/Claude répond seulement avec le document et cite la source (sinon « demande au gérant » ; allergènes, argent, sécurité renvoyés au gérant) → questions notées, résumé des manques le lundi (démonstration avancée, exemple fictif, CTA « écris-moi en message privé »)",
+  "uuids": [
+   "7132552554997629672",
+   "-6715627280818618123"
+  ],
+  "fichiers": "2026-12/semaine-53/carrousel-assistant-equipe/"
+ },
+ {
+  "date": "2027-01-01T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question (1er janvier) : quelle question ton équipe te pose dix fois par semaine ?",
+  "uuids": [
+   "621384011906171095"
+  ],
+  "fichiers": [
+   "2026-12/semaine-53/stories/2027-01-01_story_questions-equipe.png"
+  ]
  }
 ]
