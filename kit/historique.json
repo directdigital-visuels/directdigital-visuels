@@ -1464,5 +1464,145 @@
   "fichiers": [
    "2026-12/semaine-53/stories/2027-01-01_story_questions-equipe.png"
   ]
+ },
+ {
+  "date": "2027-01-04T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel",
+  "sujet": "Habitués absents : export du logiciel de réservation (si possible) → Make → Google Sheets, dernière visite > 3 mois ET accord pour être contacté, un message par trimestre → l'IA écrit un mot avec le prénom et la nouvelle carte → le gérant coche, envoi avec lien de désinscription (niveau intermédiaire, CTA « Enregistre ce post »)",
+  "uuids": [
+   "8638288832493209095",
+   "8825633931004691173"
+  ],
+  "fichiers": "2027-01/semaine-01/carrousel-clients-absents/"
+ },
+ {
+  "date": "2027-01-04T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story à sondage (notification, autoPublish false)",
+  "sujet": "Story sondage : un habitué disparaît, tu le remarques ?",
+  "uuids": [
+   "3734567422491050404"
+  ],
+  "fichiers": [
+   "2027-01/semaine-01/stories/2027-01-04_story_habitues.png"
+  ]
+ },
+ {
+  "date": "2027-01-05T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : messages vocaux du service, lus, triés, à rappeler",
+  "uuids": [
+   "-6691235537062179791"
+  ],
+  "fichiers": [
+   "2027-01/linkedin/2027-01-05_linkedin_messages-vocaux_1.png"
+  ]
+ },
+ {
+  "date": "2027-01-05T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Messages vocaux : messagerie qui envoie le vocal par e-mail (si l'opérateur le permet) → Make → Whisper transcrit → l'IA résume qui/pourquoi/avant quand → Google Sheets « à rappeler » + Telegram, le gérant rappelle (réel hybride v2, niveau avancé, accroche chef au téléphone)",
+  "uuids": [
+   "94944147647579836",
+   "-4921995821143077960"
+  ],
+  "fichiers": "2027-01/semaine-01/reel-messages-vocaux/"
+ },
+ {
+  "date": "2027-01-06T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (preuve)",
+  "sujet": "Objection « je ne sais même pas par où commencer » : répétition chaque semaine, erreur sans gravité (allergènes, remboursements, litiges exclus), plus petite version avec les outils existants ; dire ce qui ne vaut pas la peine (CTA « Envoie ce post »)",
+  "uuids": [
+   "-7058313327574892327",
+   "-6501163626225381922"
+  ],
+  "fichiers": "2027-01/semaine-01/carrousel-par-ou-commencer/"
+ },
+ {
+  "date": "2027-01-06T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : si tu ne devais automatiser qu'une seule tâche, ce serait laquelle ?",
+  "uuids": [
+   "-8478074203840363524"
+  ],
+  "fichiers": [
+   "2027-01/semaine-01/stories/2027-01-06_story_premiere-tache.png"
+  ]
+ },
+ {
+  "date": "2027-01-07T08:30",
+  "reseaux": [
+   "linkedin"
+  ],
+  "format": "visuel",
+  "sujet": "Page : petits hôtels, le ménage des chambres dans le bon ordre dès 7 h",
+  "uuids": [
+   "6903490638283623791"
+  ],
+  "fichiers": [
+   "2027-01/linkedin/2027-01-07_linkedin_chambres-hotel_1.png"
+  ]
+ },
+ {
+  "date": "2027-01-07T15:30",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "reel",
+  "sujet": "Petit hôtel, ménage des chambres : à 7 h Make lit départs/arrivées (logiciel s'il le permet, sinon export) → Google Sheets classe (arrivées anticipées, lit bébé) → liste sur Telegram, l'équipe coche « prête », la réception voit ; la gouvernante ajuste (réel hybride v2, niveau intermédiaire, accroche avatar espresso)",
+  "uuids": [
+   "1021439739576796349",
+   "-7468266896044831471"
+  ],
+  "fichiers": "2027-01/semaine-01/reel-chambres-hotel/"
+ },
+ {
+  "date": "2027-01-08T16:00",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "carrousel (décision)",
+  "sujet": "Animations de la semaine (quiz, concert, match) : Google Sheets → lundi 10 h n8n/Make → ChatGPT/Claude rédige un texte par canal à partir du tableau seulement → le gérant coche OK → Make programme Instagram/Facebook, texte prêt à copier pour fiche Google et ardoise (démonstration avancée, exemple fictif, CTA « écris-moi en message privé »)",
+  "uuids": [
+   "-8862259480910346917",
+   "-2795401351728447413"
+  ],
+  "fichiers": "2027-01/semaine-01/carrousel-animations-semaine/"
+ },
+ {
+  "date": "2027-01-08T18:00",
+  "reseaux": [
+   "instagram"
+  ],
+  "format": "story",
+  "sujet": "Story question : quiz, concert, match, tu les annonces où ?",
+  "uuids": [
+   "-1170484001582858071"
+  ],
+  "fichiers": [
+   "2027-01/semaine-01/stories/2027-01-08_story_animations.png"
+  ]
  }
 ]

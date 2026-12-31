@@ -39,6 +39,10 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 - [x] Réservations éparpillées (Instagram, e-mail, site) → un seul tableau « à confirmer » (Reel, 29/12)
 - [x] Marge des plats : facture fournisseur lue par l'IA → fiches techniques recalculées → alerte au-dessus du seuil (Reel, 31/12)
 - [x] Assistant interne de l'équipe : questions sur Telegram, réponses tirées des procédures écrites du gérant (carrousel décision, 01/01)
+- [x] Habitués absents depuis 3 mois : relance personnalisée, seulement avec leur accord, relue par le gérant (carrousel, 04/01)
+- [x] Messages vocaux du service : transcrits, résumés, liste à rappeler (Reel, 05/01)
+- [x] Petit hôtel : liste du ménage des chambres dans le bon ordre à 7 h, l'équipe coche (Reel, 07/01)
+- [x] Animations de la semaine (quiz, concert, match) : un tableau → textes par canal relus → publications programmées (carrousel décision, 08/01)
 
 ## Comprendre l'IA (version CHR)
 - [x] IA, automatisation, agent IA : version restaurant (Reel, 21/10)
@@ -50,7 +54,7 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 ## Conseils pratiques
 - [x] Les 5 questions avant d'automatiser (carrousel, 22/10)
 - [x] Où perds-tu du temps ? Le test du chronomètre sur une journée de service (carrousel, 11/11)
-- [ ] Par quoi commencer quand on n'a jamais rien automatisé
+- [x] Par quoi commencer quand on n'a jamais rien automatisé (carrousel preuve, objection « par où commencer », 06/01)
 
 ## Conversion (au plus une publication par semaine)
 - [x] Comment se passe un premier échange avec Direct Digital : tu décris ta tâche, on regarde si l'automatisation est pertinente, parfois la réponse est non (carrousel conversion, 30/10)
