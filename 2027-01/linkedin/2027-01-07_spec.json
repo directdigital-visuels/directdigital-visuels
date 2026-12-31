@@ -1,0 +1,17 @@
+{
+ "name": "2027-01-07_linkedin_chambres-hotel",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Petits hôtels · Niveau intermédiaire",
+   "title": "Le ménage des chambres :<br><span class=\"hl\">dans le bon ordre dès 7 h</span>",
+   "chips": [
+    "Départs et arrivées lus dans le logiciel",
+    "Arrivées anticipées et demandes en premier",
+    "L'équipe coche, la réception voit"
+   ],
+   "action": "La gouvernante garde la main"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "name": "2027-01-04_carrousel_clients-absents",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Restaurants, cafés · Niveau intermédiaire",
+   "title": "Tes habitués ne viennent plus ? <span class=\"hl\">Un message, au bon moment.</span>",
+   "lead": "Une automatisation en 4 temps : déclencheur, règles, action, et ta relecture avant l'envoi.",
+   "swipe": "Glisse pour voir comment"
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Un client qui ne revient pas ne prévient pas",
+   "body": "Il venait tous les mois, puis plus rien depuis la rentrée. Tu t'en rends compte par hasard, des semaines plus tard. Janvier est calme : c'est le bon moment pour lui donner une raison de revenir."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Le 1er du mois, la liste se met à jour",
+   "problem": "la date de dernière visite dort dans ton logiciel.",
+   "actions": [
+    "Make récupère l'export clients de ton logiciel de réservation, si ton logiciel le permet",
+    "Une ligne par client dans Google Sheets : prénom, dernière visite, accord pour être contacté",
+    "Pas d'export possible ? Une colonne remplie à la main suffit pour commencer"
+   ],
+   "tools": [
+    "Logiciel de réservation",
+    "Make",
+    "Google Sheets"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "Seulement les clients d'accord",
+   "problem": "relancer tout le monde, c'est du spam.",
+   "actions": [
+    "Dernière visite il y a plus de 3 mois (seuil que tu choisis)",
+    "Uniquement les clients qui ont accepté de recevoir tes messages",
+    "Un seul message par trimestre, pas plus"
+   ],
+   "tools": [
+    "Google Sheets",
+    "Make"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "L'IA prépare, tu relis",
+   "problem": "un message générique ne fait revenir personne.",
+   "actions": [
+    "ChatGPT ou Claude écrit un message court avec le prénom et ta nouvelle carte",
+    "Tu relis la liste et tu coches ceux qui partent",
+    "Gmail ou ton outil d'e-mailing envoie, avec un lien de désinscription"
+   ],
+   "tools": [
+    "ChatGPT ou Claude",
+    "Gmail"
+   ],
+   "level": "Intermédiaire"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "Rien ne part <span class=\"hl\">sans ta case cochée</span>",
+   "body": "L'automatisation repère et prépare. C'est toi qui décides qui reçoit un message, ce que tu proposes, et tu réponds toi-même à ceux qui écrivent. Aucune promotion n'est promise automatiquement.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "À garder",
+   "title": "Pour ton mois de janvier",
+   "lead": "Enregistre ce post et ressors-le le jour où tu prépares ta nouvelle carte.",
+   "action": "Enregistre ce post"
+  }
+ ]
+}

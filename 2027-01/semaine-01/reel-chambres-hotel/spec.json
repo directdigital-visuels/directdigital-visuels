@@ -1,0 +1,114 @@
+{
+ "name": "2027-01-07_reel_chambres-hotel",
+ "audio": true,
+ "cover": {
+  "kicker": "Petits hôtels",
+  "title": "Quelle chambre d'abord ? <span>La liste est prête à 7 h.</span>",
+  "tags": [
+   "Make + Sheets",
+   "Niveau intermédiaire"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/avatar-espresso-bar.jpg",
+   "tag": "Petit hôtel, 7 h",
+   "lines": [
+    "Arrivée à 12 h en 104…",
+    "*elle est prête, la 104 ?*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.0,
+   "kicker": "Petits hôtels",
+   "lines": [
+    "Le ménage,",
+    "dans le bon ordre"
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 5.6,
+   "theme": "light",
+   "kicker": "Niveau intermédiaire · Make",
+   "title": "La liste *du matin*",
+   "items": [
+    "À 7 h, Make lit départs et arrivées du jour",
+    "Dans ton logiciel hôtelier, s'il le permet",
+    "Google Sheets classe : arrivées tôt en premier",
+    "Lit bébé, arrivée tardive : notés sur la ligne",
+    "La liste part à l'équipe sur Telegram"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 3.6,
+   "title": "L'équipe *coche depuis l'étage*",
+   "name": "Telegram · Ménage",
+   "sub": "exemple fictif",
+   "messages": [
+    {
+     "side": "in",
+     "text": "1. Chambre 104, arrivée 12 h, lit bébé"
+    },
+    {
+     "side": "out",
+     "text": "104 prête ✅"
+    }
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 3.6,
+   "title": "La réception *le voit*",
+   "notifs": [
+    {
+     "app": "Google Sheets",
+     "title": "Chambre 104 : prête",
+     "text": "Cochée par l'équipe ménage",
+     "time": "11 h 20"
+    },
+    {
+     "app": "Make",
+     "title": "Arrivée à 12 h",
+     "text": "Chambre 104 prête, client prévenu par la réception",
+     "time": "11 h 21"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 3.6,
+   "title": "Ce qui change",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "La liste au crayon",
+     "Des allers-retours à l'étage",
+     "« Elle est prête ? »"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Un ordre clair à 7 h",
+     "Coché depuis le téléphone",
+     "La gouvernante ajuste"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 3.2,
+   "lines": [
+    "Le bon ordre,",
+    "*sans courir à l'étage.*"
+   ],
+   "cta": "Envoie-le à ta gouvernante",
+   "cta_icon": "send"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "name": "2027-01-08_carrousel_animations-semaine",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Bars, restaurants · Démonstration",
+   "title": "Tes soirées : <span class=\"hl\">écrites une fois, annoncées partout.</span>",
+   "lead": "Démonstration d'une automatisation avancée que je mets en place. Exemple fictif."
+  },
+  {
+   "type": "text",
+   "kicker": "Le problème",
+   "title": "Une soirée, quatre textes à écrire",
+   "body": "Pour une soirée quiz, il faut un post Instagram, un post Facebook, un mot sur la fiche Google et l'ardoise. Le lundi, tu n'as pas le temps : l'annonce part la veille, ou pas du tout."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Étape 1 · Le déclencheur",
+   "title": "Un seul tableau pour tes animations",
+   "problem": "les infos sont dans ta tête et dans tes messages.",
+   "actions": [
+    "Google Sheets : date, animation, horaire, prix, photo",
+    "Le lundi à 10 h, n8n ou Make lit les animations de la semaine",
+    "Une ligne vide ? Rien ne part, rien n'est inventé"
+   ],
+   "tools": [
+    "Google Sheets",
+    "n8n ou Make"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Étape 2 · Les règles",
+   "title": "L'IA rédige dans ton ton",
+   "problem": "le même texte copié partout sonne faux.",
+   "actions": [
+    "ChatGPT ou Claude écrit un texte par canal, à partir de tes infos seulement",
+    "Il suit tes exemples de posts passés et ta façon de parler",
+    "Brouillons envoyés dans une colonne « À relire »"
+   ],
+   "tools": [
+    "ChatGPT ou Claude (offre payante)"
+   ],
+   "level": "Avancé"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Étape 3 · L'action",
+   "title": "Tu valides, ça part",
+   "problem": "un post publié sans relecture, c'est risqué.",
+   "actions": [
+    "Tu corriges et tu coches « OK » depuis ton téléphone",
+    "Make programme les posts Instagram et Facebook validés (comptes pro)",
+    "Le texte pour la fiche Google et l'ardoise t'arrive prêt à copier"
+   ],
+   "tools": [
+    "Make",
+    "Instagram",
+    "Facebook"
+   ],
+   "level": "Sur mesure"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qui reste humain",
+   "title": "Rien ne part <span class=\"hl\">sans ton OK</span>",
+   "body": "Tu choisis les animations, les prix et les photos. L'IA ne promet rien que tu n'as pas écrit dans le tableau, et c'est toi qui réponds aux commentaires et aux questions des clients.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "Pour ton établissement",
+   "title": "Tu veux annoncer tes soirées sans y passer ton lundi ?",
+   "lead": "Écris-moi en message privé, c'est moi, Yohan, qui réponds. On regarde si ça vaut le coup chez toi : parfois, la réponse est non.",
+   "action": "Écris-moi en message privé"
+  }
+ ]
+}

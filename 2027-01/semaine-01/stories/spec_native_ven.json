@@ -1,0 +1,11 @@
+{
+ "name": "2027-01-08_story_animations",
+ "bg": "../../../kit/brand/story-bg/bg_bar.jpg",
+ "tag": "Question du soir 👀",
+ "lines": [
+  "Quiz, concert, match :",
+  "tu les annonces où ?"
+ ],
+ "hl": "tu les annonces où",
+ "foot": "Réponds-moi en message 👇"
+}

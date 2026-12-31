@@ -1,0 +1,17 @@
+{
+ "name": "2027-01-05_linkedin_messages-vocaux",
+ "format": "post",
+ "slides": [
+  {
+   "type": "ask",
+   "kicker": "Restaurants · Niveau avancé",
+   "title": "Messages vocaux du service :<br><span class=\"hl\">lus, triés, à rappeler</span>",
+   "chips": [
+    "Le vocal arrive par e-mail, si l'opérateur le permet",
+    "Transcrit, puis résumé par l'IA",
+    "Une liste « à rappeler » par urgence"
+   ],
+   "action": "Le rappel reste le vôtre"
+  }
+ ]
+}

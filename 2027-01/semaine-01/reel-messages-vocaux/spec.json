@@ -1,0 +1,120 @@
+{
+ "name": "2027-01-05_reel_messages-vocaux",
+ "audio": true,
+ "cover": {
+  "kicker": "Restaurants",
+  "title": "Messages vocaux ? <span>Lus, triés, à rappeler.</span>",
+  "tags": [
+   "Make + IA",
+   "Niveau avancé"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "dur": 3.0,
+   "src": "../../../kit/brand/story-bg/chef-au-telephone-cuisine.jpg",
+   "tag": "Après le service",
+   "lines": [
+    "Six messages vocaux…",
+    "*je les écoute quand ?*"
+   ]
+  },
+  {
+   "type": "hook",
+   "dur": 2.0,
+   "kicker": "Restaurants",
+   "lines": [
+    "Tes vocaux,",
+    "lus pour toi"
+   ]
+  },
+  {
+   "type": "notif",
+   "dur": 4.0,
+   "title": "Pendant le service, *ça sonne*",
+   "notifs": [
+    {
+     "app": "Messagerie",
+     "title": "Nouveau message vocal",
+     "text": "0 min 48 · exemple fictif",
+     "time": "12 h 41"
+    },
+    {
+     "app": "Messagerie",
+     "title": "Nouveau message vocal",
+     "text": "1 min 12 · exemple fictif",
+     "time": "13 h 05"
+    },
+    {
+     "app": "Messagerie",
+     "title": "Nouveau message vocal",
+     "text": "0 min 31 · exemple fictif",
+     "time": "13 h 22"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 5.6,
+   "theme": "light",
+   "kicker": "Niveau avancé · Make",
+   "title": "Du vocal *au tableau*",
+   "items": [
+    "Ta messagerie envoie le vocal par e-mail, si ton opérateur le permet",
+    "Make récupère le fichier audio",
+    "Whisper (OpenAI, payant) le transcrit",
+    "L'IA résume : qui, pourquoi, avant quand",
+    "Une ligne « à rappeler » dans Google Sheets"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 3.6,
+   "title": "Sur ton téléphone, *l'essentiel*",
+   "name": "Telegram",
+   "sub": "exemple fictif",
+   "messages": [
+    {
+     "side": "in",
+     "text": "À rappeler : une cliente, groupe de 10 le 23/01, avant 18 h."
+    },
+    {
+     "side": "in",
+     "text": "À rappeler : fournisseur, livraison de jeudi décalée."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "dur": 3.6,
+   "title": "Ce qui change",
+   "left": {
+    "label": "Avant",
+    "items": [
+     "Écouter chaque vocal",
+     "Noter sur un coin de ticket",
+     "Oublier un rappel"
+    ]
+   },
+   "right": {
+    "label": "Après",
+    "items": [
+     "Lire en 1 coup d'œil",
+     "Une liste par urgence",
+     "Toi, tu rappelles"
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "dur": 3.2,
+   "lines": [
+    "Plus de vocal",
+    "*oublié dans le téléphone.*"
+   ],
+   "cta": "Envoie-le à ton associé",
+   "cta_icon": "send"
+  }
+ ]
+}

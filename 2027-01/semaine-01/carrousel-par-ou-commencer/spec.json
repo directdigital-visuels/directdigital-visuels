@@ -1,0 +1,80 @@
+{
+ "name": "2027-01-06_carrousel_par-ou-commencer",
+ "format": "post",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Objection fréquente",
+   "title": "« Je ne sais même pas <span class=\"hl\">par où commencer.</span> »",
+   "lead": "C'est normal. Voici comment je choisis la première tâche à automatiser, et celles que je laisse de côté.",
+   "swipe": "Glisse pour voir la méthode"
+  },
+  {
+   "type": "text",
+   "kicker": "La vraie difficulté",
+   "title": "Tout paraît automatisable, donc rien ne bouge",
+   "body": "Réservations, avis, factures, planning, messages : la liste est longue et on ne sait pas laquelle prendre. Le risque, c'est de vouloir tout faire d'un coup, ou de ne rien faire."
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "label": "Critère 1 · La répétition",
+   "title": "Une tâche qui revient chaque semaine",
+   "problem": "une tâche rare ne mérite pas d'être automatisée.",
+   "actions": [
+    "Pendant une semaine, note chaque tâche de bureau et sa durée",
+    "Garde celles qui reviennent au moins chaque semaine",
+    "Les mêmes étapes à chaque fois : bon signe"
+   ],
+   "tools": [
+    "Papier ou Google Sheets"
+   ]
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "label": "Critère 2 · Le risque",
+   "title": "Une erreur sans gravité",
+   "problem": "commencer par le plus sensible, c'est se faire peur.",
+   "actions": [
+    "Allergènes, remboursements, litiges : jamais en premier, et toujours humains",
+    "Mieux : ranger, prévenir, préparer un brouillon",
+    "Si l'outil se trompe, tu dois t'en rendre compte tout de suite"
+   ],
+   "tools": [
+    "Ton bon sens"
+   ]
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "label": "Critère 3 · La plus petite version",
+   "title": "Un premier pas qui marche en une semaine",
+   "problem": "un projet trop gros ne voit jamais le jour.",
+   "actions": [
+    "Exemple : les demandes de groupe rangées dans un tableau",
+    "Avec les outils que tu as déjà : Gmail, Google Sheets",
+    "Tu ajoutes l'IA ou un outil comme Make ensuite, si ça vaut le coup"
+   ],
+   "tools": [
+    "Gmail",
+    "Google Sheets",
+    "Make"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Ce que je fais en premier",
+   "title": "Je commence par <span class=\"hl\">dire ce qui ne vaut pas la peine</span>",
+   "body": "Quand un gérant me décrit ses journées, une partie des tâches n'a pas besoin d'outil : un modèle de réponse ou une habitude suffit. On garde l'automatisation pour celle qui revient vraiment.",
+   "dark": true
+  },
+  {
+   "type": "cta",
+   "kicker": "À partager",
+   "title": "Ton associé hésite aussi ?",
+   "lead": "Envoie-lui ce post : faites la liste de la semaine à deux.",
+   "action": "Envoie ce post"
+  }
+ ]
+}
