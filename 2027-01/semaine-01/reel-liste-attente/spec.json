@@ -1,0 +1,15 @@
+{
+ "name": "2027-01-04_reel_liste-attente",
+ "audio": true,
+ "cover": {"kicker": "En salle", "title": "Complet ? <span>Ta liste d'attente prévient les clients.</span>", "tags": ["Make + SMS", "Niveau intermédiaire"]},
+ "scenes": [
+  {"type": "clip", "dur": 3.0, "src": "../../../kit/brand/story-bg/avatar-telephone-cuisine.jpg", "tag": "Samedi, 20 h 30", "lines": ["Complet.", "*Trois tables attendent à la porte.*"]},
+  {"type": "hook", "dur": 2.2, "kicker": "Maîtres de salle", "lines": ["Ils attendent au bar,", "le SMS les appelle"]},
+  {"type": "phone", "dur": 4.8, "title": "La table se libère, *le SMS part*", "name": "Client", "sub": "SMS · exemple fictif", "messages": [
+     {"side": "out", "text": "Ta table pour 4 est prête ! Présente-toi à l'accueil dans les 10 minutes."},
+     {"side": "in", "text": "Super, on arrive !"}]},
+  {"type": "list", "dur": 5.4, "theme": "light", "kicker": "Niveau intermédiaire", "title": "L'automatisation en *3 étapes*", "items": ["QR code à l'entrée → formulaire : prénom, couverts, téléphone", "La demande s'ajoute dans Google Sheets, dans l'ordre d'arrivée", "Table libre : tu coches, Make envoie le SMS (service payant)"]},
+  {"type": "point", "dur": 4.0, "title": "Ce qui reste *humain*", "text": "L'ordre de passage et le placement : c'est l'accueil qui décide.", "ex_label": "Pour le client", "ex_text": "Il patiente au bar ou dans la rue d'à côté, au lieu de faire la queue devant la porte."},
+  {"type": "end", "dur": 3.8, "lines": ["Moins de monde à la porte,", "plus de calme à l'accueil."], "cta": "Envoie-le à ton maître d'hôtel", "cta_icon": "send"}
+ ]
+}

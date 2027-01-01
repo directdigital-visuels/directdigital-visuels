@@ -1,0 +1,15 @@
+{
+ "name": "2027-01-05_reel_demandes-chambre",
+ "audio": true,
+ "cover": {"kicker": "Petits hôtels", "title": "Demandes en chambre : <span>vues, prises, suivies.</span>", "tags": ["QR code + Telegram", "Niveau intermédiaire"]},
+ "scenes": [
+  {"type": "clip", "dur": 3.0, "src": "../../../kit/brand/story-bg/avatar-espresso-bar.jpg", "tag": "Réception, 22 h", "lines": ["« Vous pouvez monter", "*des serviettes en 204 ?* »"]},
+  {"type": "hook", "dur": 2.2, "kicker": "Petits hôtels", "lines": ["Les demandes en chambre,", "sans courir après personne"]},
+  {"type": "notif", "dur": 4.8, "title": "La demande arrive *au bon endroit*", "notifs": [
+     {"app": "Telegram", "title": "Chambre 204 · serviettes", "text": "Bouton « Je m'en occupe » (exemple fictif)", "time": "22:04"},
+     {"app": "Google Sheets", "title": "Demande traitée", "text": "204 · prise à 22:05, faite à 22:11 (exemple fictif)", "time": "22:11"}]},
+  {"type": "list", "dur": 5.4, "theme": "light", "kicker": "Niveau intermédiaire", "title": "L'automatisation en *3 étapes*", "items": ["Un QR code par chambre → formulaire : serviettes, oreiller, taxi, réveil", "Make envoie la demande au groupe Telegram de l'équipe", "« Je m'en occupe » : la demande est suivie dans Google Sheets"]},
+  {"type": "point", "dur": 4.0, "title": "Ce qui reste *humain*", "text": "Une réclamation ou un souci de santé : le client appelle la réception, comme avant.", "ex_label": "Pour la réception", "ex_text": "Elle voit qui s'occupe de quoi, sans quitter le comptoir."},
+  {"type": "end", "dur": 3.8, "lines": ["Chaque demande est vue,", "aucune n'est oubliée."], "cta": "Envoie-le à ta réception", "cta_icon": "send"}
+ ]
+}
