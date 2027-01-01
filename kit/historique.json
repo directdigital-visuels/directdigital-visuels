@@ -1471,13 +1471,15 @@
    "instagram",
    "facebook"
   ],
-  "format": "carrousel",
-  "sujet": "Habitués absents : export du logiciel de réservation (si possible) → Make → Google Sheets, dernière visite > 3 mois ET accord pour être contacté, un message par trimestre → l'IA écrit un mot avec le prénom et la nouvelle carte → le gérant coche, envoi avec lien de désinscription (niveau intermédiaire, CTA « Enregistre ce post »)",
+  "format": "reel",
+  "sujet": "Thème service (test) : liste d'attente en salle, QR code → formulaire → Google Sheets → SMS via Make quand la table se libère (remplace le carrousel habitués absents le 01/01)",
   "uuids": [
    "8638288832493209095",
    "8825633931004691173"
   ],
-  "fichiers": "2027-01/semaine-01/carrousel-clients-absents/"
+  "fichiers": [
+   "2027-01/semaine-01/reel-liste-attente/2027-01-04_reel_liste-attente.mp4"
+  ]
  },
  {
   "date": "2027-01-04T18:00",
@@ -1485,12 +1487,12 @@
    "instagram"
   ],
   "format": "story à sondage (notification, autoPublish false)",
-  "sujet": "Story sondage : un habitué disparaît, tu le remarques ?",
+  "sujet": "Story sondage : complet un samedi soir, des clients à la porte, tu fais quoi ?",
   "uuids": [
    "3734567422491050404"
   ],
   "fichiers": [
-   "2027-01/semaine-01/stories/2027-01-04_story_habitues.png"
+   "2027-01/semaine-01/stories/2027-01-04_story_attente-porte.png"
   ]
  },
  {
@@ -1514,21 +1516,22 @@
    "facebook"
   ],
   "format": "reel",
-  "sujet": "Messages vocaux : messagerie qui envoie le vocal par e-mail (si l'opérateur le permet) → Make → Whisper transcrit → l'IA résume qui/pourquoi/avant quand → Google Sheets « à rappeler » + Telegram, le gérant rappelle (réel hybride v2, niveau avancé, accroche chef au téléphone)",
+  "sujet": "Thème service (test) : petit hôtel, demandes en chambre par QR code → Make → Telegram « Je m'en occupe » → suivi Google Sheets (remplace le réel messages vocaux le 01/01, sujet reporté)",
   "uuids": [
    "94944147647579836",
    "-4921995821143077960"
   ],
-  "fichiers": "2027-01/semaine-01/reel-messages-vocaux/"
+  "fichiers": [
+   "2027-01/semaine-01/reel-demandes-chambre/2027-01-05_reel_demandes-chambre.mp4"
+  ]
  },
  {
   "date": "2027-01-06T16:00",
   "reseaux": [
-   "instagram",
-   "facebook"
+   "instagram"
   ],
   "format": "carrousel (preuve)",
-  "sujet": "Objection « je ne sais même pas par où commencer » : répétition chaque semaine, erreur sans gravité (allergènes, remboursements, litiges exclus), plus petite version avec les outils existants ; dire ce qui ne vaut pas la peine (CTA « Envoie ce post »)",
+  "sujet": "Objection « je ne sais même pas par où commencer » : répétition chaque semaine, erreur sans gravité (allergènes, remboursements, litiges exclus), plus petite version avec les outils existants ; dire ce qui ne vaut pas la peine (CTA « Envoie ce post ») (Facebook passé en brouillon le 01/01 : réels seuls sur Facebook)",
   "uuids": [
    "-7058313327574892327",
    "-6501163626225381922"
@@ -1580,11 +1583,10 @@
  {
   "date": "2027-01-08T16:00",
   "reseaux": [
-   "instagram",
-   "facebook"
+   "instagram"
   ],
   "format": "carrousel (décision)",
-  "sujet": "Animations de la semaine (quiz, concert, match) : Google Sheets → lundi 10 h n8n/Make → ChatGPT/Claude rédige un texte par canal à partir du tableau seulement → le gérant coche OK → Make programme Instagram/Facebook, texte prêt à copier pour fiche Google et ardoise (démonstration avancée, exemple fictif, CTA « écris-moi en message privé »)",
+  "sujet": "Animations de la semaine (quiz, concert, match) : Google Sheets → lundi 10 h n8n/Make → ChatGPT/Claude rédige un texte par canal à partir du tableau seulement → le gérant coche OK → Make programme Instagram/Facebook, texte prêt à copier pour fiche Google et ardoise (démonstration avancée, exemple fictif, CTA « écris-moi en message privé ») (Facebook passé en brouillon le 01/01 : réels seuls sur Facebook)",
   "uuids": [
    "-8862259480910346917",
    "-2795401351728447413"

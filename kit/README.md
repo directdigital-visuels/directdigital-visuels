@@ -51,3 +51,10 @@ Cible CHR : ne jamais publier pendant les services (11 h 30-14 h 30 et 19 h-22 h
 - **Plus de posts « question à la communauté »** (le compte n'a pas encore d'audience engagée) : le vendredi devient un contenu « démonstration + écris-moi en message privé ». Les questions restent possibles en story uniquement.
 - **Facebook : 3 hashtags** en fin de texte (#restaurateur #Toulouse + un hashtag du sujet).
 - **Sondages en story** : impossibles à programmer (ni Instagram ni Facebook). La story du lundi part en notification (`autoPublish: false`) pour que Yohan ajoute l'autocollant Sondage ; les choix sont donnés dans le récapitulatif.
+
+## Règles du 01/01/2027 (demandes de Yohan, prioritaires sur les précédentes)
+- **Test du thème « pendant le service »** : le réel du 08/12 (serveur absent) est le record du compte (84 personnes). Les réels des 04/01 (liste d'attente en salle) et 05/01 (demandes en chambre, hôtel) testent ce thème pour les maîtres de salle, les réceptions et les gérants. Mesure : si l'un des deux dépasse 30 personnes touchées ou la moyenne des 6 réels précédents, ce thème devient la majorité des réels (salle, accueil, réception, coordination cuisine-salle, coup de feu). Sinon, retour à la variété de thèmes. En attendant la mesure : au moins un réel « service » par semaine.
+- **Appels à l'action** : continuer à proposer « Envoie-le à… » et « Enregistre… » (une seule action par post). Le test envoi / enregistrement est clos.
+- **Facebook : uniquement les réels.** Plus de carrousel, d'image ni de story sur Facebook.
+- **Carrousels Instagram seulement quand le format est nécessaire** (checklist, méthode pas à pas à garder, comparaison), 2 par semaine au maximum. Sinon, un réel.
+- **Prospection du matin : elle continue** (Yohan utilisera le CRM).

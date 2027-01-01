@@ -78,3 +78,17 @@ Chaque sujet = un problème concret du métier + l'action à faire + les outils.
 ## Décision (le vendredi, en alternance avec le guide)
 - [ ] Le diagnostic de 20 minutes : ce que tu prépares, ce que tu obtiens, et pourquoi la réponse est parfois non
 - [ ] 3 tâches que je déconseille d'automatiser dans un restaurant
+
+
+## Reportés
+- [ ] Messages vocaux du service : transcrits, résumés, liste à rappeler (réel prêt dans 2027-01/semaine-01/reel-messages-vocaux/, remplacé le 01/01)
+- [ ] Habitués absents : message de retour relu par le gérant (carrousel prêt dans 2027-01/semaine-01/carrousel-clients-absents/, remplacé le 01/01)
+
+## Thème service (salle, accueil, réception) — en test depuis le 04/01
+- [x] Liste d'attente en salle, SMS quand la table se libère (Reel, 04/01)
+- [x] Demandes en chambre : QR code, Telegram, suivi (Reel, 05/01)
+- [ ] Annonce des plats du jour et des ruptures à toute la salle avant le service
+- [ ] Allergies et anniversaires du soir : brief de service au maître d'hôtel
+- [ ] Table qui attend l'addition : signal discret de la salle à la caisse
+- [ ] Réception : arrivées tardives et codes d'accès envoyés automatiquement
+- [ ] Cuisine et salle : « le plat de la 12 est prêt » sans crier à travers le passe
